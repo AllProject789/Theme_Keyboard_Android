@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "release_tag": "assets-v1",
-  "published_at": "2026-12-16T07:30:48Z",
+  "published_at": "2026-12-16T08:13:12Z",
   "min_app_build": 1,
   "files": {
     "themes": {
       "path": "catalog/v1/themes.json",
       "count": 175,
-      "sha256": "843ee40710361f9e241774df8028229252f1366dd84228355232467f7b902bea"
+      "sha256": "c0ad63b281041c16aead36d2dce7c6883a9f856ec392032bcbad7bec32fc2915"
     },
     "wallpapers": {
       "path": "catalog/v1/wallpapers.json",
