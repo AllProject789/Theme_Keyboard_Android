@@ -1,52 +1,43 @@
 # Theme_Keyboard_Android — content repo
 
-Themes, wallpapers and art for the Kawaii Keyboard Android app. **Content only — no code.**
+Themes, wallpapers and art for the Kawaii Keyboard app. Every install reads this repo on its next
+cold start, so a change published here goes live without a Play Store release.
 
-The app reads this repo directly over a CDN with no token. Publishing a commit here is what
-makes a change live in every installed app, on its next cold start.
+**Do not hand-edit the JSON.** It is generated, and `index.json` carries a sha256 of every file —
+an edit that misses the hash is ignored by the app. Publish through the dashboard
+(`dashboard/` in the app repo) or regenerate with `tools/build_catalog.py`.
+
+## What lives where
+
+Two homes, because one does not work for both jobs.
+
+| | Here, in git | In a GitHub Release |
+|---|---|---|
+| | `catalog/v1/*.json`, `assets/**/preview.webp` | `<theme_id>.zip`, one per theme |
+| Size | ~8 MB | ~103 MB |
+| Served by | jsDelivr, raw as fallback | `objects.githubusercontent.com` |
+| Fetched | on every cold start | once, when a theme is applied |
+
+**jsDelivr refuses any package over 50 MB.** The first cut of this repo held every asset — 164 MB —
+and jsDelivr answered `403 Package size exceeded the configured limit of 50 MB` for every file.
+Keeping only the JSON and 720 px previews in git holds it near 8 MB, so the CDN serves it again.
+
+`index.json`'s `release_tag` names the release the app pulls bundles from. Publishing new assets
+means a new tag and a bumped `revision`.
 
 ## Layout
 
 ```
-catalog/v1/
-  index.json        ← the only file the app polls; carries revision + a sha256 per file
-  themes.json
-  wallpapers.json   ← structured, empty until content lands
-  art.json
-  categories.json
-assets/
-  themes/<id>/      preview, background, keycap_normal/special/space/special_row3,
-                    popup, effect, font.ttf, sound.mp3   (a missing piece is simply absent)
-  wallpapers/<id>/  preview, full
+catalog/v1/index.json        revision, release_tag, sha256 of every file below
+           themes.json       175 themes, 164 available
+           wallpapers.json   empty, structured, ready for content
+           art.json          sticker / kaomoji / text-art packs
+           categories.json   display order and labels
+assets/themes/<id>/preview.webp    720 px card preview
 ```
 
-`v1` is the schema version. A breaking change becomes `v2`; `v1` keeps being served so apps
-already in the wild never break.
+Each release zip holds `background.webp`, `keycap_normal.webp`, `keycap_special.webp`,
+`keycap_space.webp` and, when the theme has them, `keycap_special_row3.webp`, `popup.webp`,
+`effect.webp`, `font.ttf`, `sound.mp3`. A missing piece is simply absent — never substituted.
 
-## Read URLs
-
-```
-https://cdn.jsdelivr.net/gh/AllProject789/Theme_Keyboard_Android@main/<path>
-https://raw.githubusercontent.com/AllProject789/Theme_Keyboard_Android/main/<path>
-```
-
-jsDelivr is the first choice and caches hard, so a publish can take minutes to reach everyone.
-`index.json` is read from `raw` first, so the revision poll is never stale.
-
-## How to change it
-
-Through the dashboard, not by hand — it validates, bumps `revision`, recomputes every `sha256`
-and writes all five files in one commit, so readers never see a half-written catalog.
-
-Editing a file here directly without bumping `revision` in `index.json` means no app will
-notice the change.
-
-## Rules
-
-- **`id` is permanent.** It is what an install has already unlocked and stored. Rename the
-  `name`, never the `id`. To retire a theme set `available: false` rather than deleting it.
-- **A missing asset stays missing.** No substitutes — the app renders a theme without its
-  optional pieces.
-- This repo is read-only to the app. Nothing here holds a token or a secret.
-
-Schema and full detail: the app project's `docs/remote_catalog.md`.
+The full schema is `docs/remote_catalog.md` in the app repo.

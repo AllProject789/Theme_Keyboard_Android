@@ -1,0 +1,3 @@
+# Theme bundles are uploaded to a GitHub Release, never committed:
+# jsDelivr refuses any package over 50 MB, and 175 bundles are ~103 MB.
+release/
