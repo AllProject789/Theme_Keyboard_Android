@@ -1,0 +1,1289 @@
+{
+  "schema": 1,
+  "backgrounds": [
+    {
+      "id": "bg_001",
+      "name": "Background 1",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_001.webp",
+      "bytes": 8916
+    },
+    {
+      "id": "bg_002",
+      "name": "Background 2",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_002.webp",
+      "bytes": 13106
+    },
+    {
+      "id": "bg_003",
+      "name": "Background 3",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_003.webp",
+      "bytes": 17766
+    },
+    {
+      "id": "bg_004",
+      "name": "Background 4",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_004.webp",
+      "bytes": 10156
+    },
+    {
+      "id": "bg_005",
+      "name": "Background 5",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_005.webp",
+      "bytes": 9714
+    },
+    {
+      "id": "bg_006",
+      "name": "Background 6",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_006.webp",
+      "bytes": 8584
+    },
+    {
+      "id": "bg_007",
+      "name": "Background 7",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_007.webp",
+      "bytes": 18172
+    },
+    {
+      "id": "bg_008",
+      "name": "Background 8",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_008.webp",
+      "bytes": 4296
+    },
+    {
+      "id": "bg_009",
+      "name": "Background 9",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_009.webp",
+      "bytes": 22334
+    },
+    {
+      "id": "bg_010",
+      "name": "Background 10",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_010.webp",
+      "bytes": 9576
+    },
+    {
+      "id": "bg_011",
+      "name": "Background 11",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_011.webp",
+      "bytes": 26622
+    },
+    {
+      "id": "bg_012",
+      "name": "Background 12",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_012.webp",
+      "bytes": 32204
+    },
+    {
+      "id": "bg_013",
+      "name": "Background 13",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_013.webp",
+      "bytes": 2896
+    },
+    {
+      "id": "bg_014",
+      "name": "Background 14",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_014.webp",
+      "bytes": 46094
+    },
+    {
+      "id": "bg_015",
+      "name": "Background 15",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_015.webp",
+      "bytes": 40590
+    },
+    {
+      "id": "bg_016",
+      "name": "Background 16",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_016.webp",
+      "bytes": 79870
+    },
+    {
+      "id": "bg_017",
+      "name": "Background 17",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_017.webp",
+      "bytes": 29822
+    },
+    {
+      "id": "bg_018",
+      "name": "Background 18",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_018.webp",
+      "bytes": 36702
+    },
+    {
+      "id": "bg_019",
+      "name": "Background 19",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_019.webp",
+      "bytes": 16386
+    },
+    {
+      "id": "bg_020",
+      "name": "Background 20",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_020.webp",
+      "bytes": 32056
+    },
+    {
+      "id": "bg_021",
+      "name": "Background 21",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_021.webp",
+      "bytes": 49288
+    },
+    {
+      "id": "bg_022",
+      "name": "Background 22",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_022.webp",
+      "bytes": 13008
+    },
+    {
+      "id": "bg_023",
+      "name": "Background 23",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_023.webp",
+      "bytes": 11192
+    },
+    {
+      "id": "bg_024",
+      "name": "Background 24",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_024.webp",
+      "bytes": 34244
+    },
+    {
+      "id": "bg_025",
+      "name": "Background 25",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_025.webp",
+      "bytes": 24560
+    },
+    {
+      "id": "bg_026",
+      "name": "Background 26",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_026.webp",
+      "bytes": 31696
+    },
+    {
+      "id": "bg_027",
+      "name": "Background 27",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_027.webp",
+      "bytes": 16806
+    },
+    {
+      "id": "bg_028",
+      "name": "Background 28",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_028.webp",
+      "bytes": 7558
+    },
+    {
+      "id": "bg_029",
+      "name": "Background 29",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_029.webp",
+      "bytes": 14120
+    },
+    {
+      "id": "bg_030",
+      "name": "Background 30",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_030.webp",
+      "bytes": 10238
+    },
+    {
+      "id": "bg_031",
+      "name": "Background 31",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_031.webp",
+      "bytes": 24926
+    },
+    {
+      "id": "bg_061",
+      "name": "Background 61",
+      "categories": [
+        "anime"
+      ],
+      "category": "Anime",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_061.webp",
+      "bytes": 27106
+    },
+    {
+      "id": "bg_062",
+      "name": "Background 62",
+      "categories": [
+        "anime"
+      ],
+      "category": "Anime",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_062.webp",
+      "bytes": 107430
+    },
+    {
+      "id": "bg_063",
+      "name": "Background 63",
+      "categories": [
+        "anime"
+      ],
+      "category": "Anime",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_063.webp",
+      "bytes": 153116
+    },
+    {
+      "id": "bg_064",
+      "name": "Background 64",
+      "categories": [
+        "anime"
+      ],
+      "category": "Anime",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_064.webp",
+      "bytes": 120956
+    },
+    {
+      "id": "bg_065",
+      "name": "Background 65",
+      "categories": [
+        "anime"
+      ],
+      "category": "Anime",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_065.webp",
+      "bytes": 148858
+    },
+    {
+      "id": "bg_066",
+      "name": "Background 66",
+      "categories": [
+        "anime"
+      ],
+      "category": "Anime",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_066.webp",
+      "bytes": 118324
+    },
+    {
+      "id": "bg_067",
+      "name": "Background 67",
+      "categories": [
+        "anime"
+      ],
+      "category": "Anime",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_067.webp",
+      "bytes": 108066
+    },
+    {
+      "id": "bg_068",
+      "name": "Background 68",
+      "categories": [
+        "anime"
+      ],
+      "category": "Anime",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_068.webp",
+      "bytes": 170268
+    },
+    {
+      "id": "bg_069",
+      "name": "Background 69",
+      "categories": [
+        "anime"
+      ],
+      "category": "Anime",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_069.webp",
+      "bytes": 176366
+    },
+    {
+      "id": "bg_070",
+      "name": "Background 70",
+      "categories": [
+        "anime"
+      ],
+      "category": "Anime",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_070.webp",
+      "bytes": 120246
+    },
+    {
+      "id": "bg_071",
+      "name": "Background 71",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_071.webp",
+      "bytes": 113762
+    },
+    {
+      "id": "bg_072",
+      "name": "Background 72",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_072.webp",
+      "bytes": 138772
+    },
+    {
+      "id": "bg_073",
+      "name": "Background 73",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_073.webp",
+      "bytes": 148284
+    },
+    {
+      "id": "bg_074",
+      "name": "Background 74",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_074.webp",
+      "bytes": 135062
+    },
+    {
+      "id": "bg_075",
+      "name": "Background 75",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_075.webp",
+      "bytes": 133216
+    },
+    {
+      "id": "bg_076",
+      "name": "Background 76",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_076.webp",
+      "bytes": 128242
+    },
+    {
+      "id": "bg_077",
+      "name": "Background 77",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_077.webp",
+      "bytes": 141098
+    },
+    {
+      "id": "bg_078",
+      "name": "Background 78",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_078.webp",
+      "bytes": 140870
+    },
+    {
+      "id": "bg_079",
+      "name": "Background 79",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_079.webp",
+      "bytes": 39050
+    },
+    {
+      "id": "bg_080",
+      "name": "Background 80",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_080.webp",
+      "bytes": 44238
+    },
+    {
+      "id": "bg_081",
+      "name": "Background 81",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_081.webp",
+      "bytes": 26052
+    },
+    {
+      "id": "bg_085",
+      "name": "Background 85",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_085.webp",
+      "bytes": 139398
+    },
+    {
+      "id": "bg_086",
+      "name": "Background 86",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_086.webp",
+      "bytes": 142196
+    },
+    {
+      "id": "bg_087",
+      "name": "Background 87",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_087.webp",
+      "bytes": 150306
+    },
+    {
+      "id": "bg_089",
+      "name": "Background 89",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_089.webp",
+      "bytes": 133554
+    },
+    {
+      "id": "bg_090",
+      "name": "Background 90",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_090.webp",
+      "bytes": 109926
+    },
+    {
+      "id": "bg_091",
+      "name": "Background 91",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_091.webp",
+      "bytes": 148520
+    },
+    {
+      "id": "bg_092",
+      "name": "Background 92",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_092.webp",
+      "bytes": 34736
+    },
+    {
+      "id": "bg_093",
+      "name": "Background 93",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_093.webp",
+      "bytes": 13504
+    },
+    {
+      "id": "bg_094",
+      "name": "Background 94",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_094.webp",
+      "bytes": 12830
+    },
+    {
+      "id": "bg_095",
+      "name": "Background 95",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_095.webp",
+      "bytes": 8710
+    },
+    {
+      "id": "bg_096",
+      "name": "Background 96",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_096.webp",
+      "bytes": 11942
+    },
+    {
+      "id": "bg_097",
+      "name": "Background 97",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_097.webp",
+      "bytes": 5536
+    },
+    {
+      "id": "bg_098",
+      "name": "Background 98",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_098.webp",
+      "bytes": 31374
+    },
+    {
+      "id": "bg_099",
+      "name": "Background 99",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_099.webp",
+      "bytes": 10032
+    },
+    {
+      "id": "bg_100",
+      "name": "Background 100",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_100.webp",
+      "bytes": 9418
+    },
+    {
+      "id": "bg_101",
+      "name": "Background 101",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_101.webp",
+      "bytes": 19064
+    },
+    {
+      "id": "bg_102",
+      "name": "Background 102",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_102.webp",
+      "bytes": 9576
+    },
+    {
+      "id": "bg_103",
+      "name": "Background 103",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_103.webp",
+      "bytes": 13724
+    },
+    {
+      "id": "bg_104",
+      "name": "Background 104",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_104.webp",
+      "bytes": 12358
+    },
+    {
+      "id": "bg_105",
+      "name": "Background 105",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_105.webp",
+      "bytes": 27632
+    },
+    {
+      "id": "bg_106",
+      "name": "Background 106",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_106.webp",
+      "bytes": 61076
+    },
+    {
+      "id": "bg_107",
+      "name": "Background 107",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_107.webp",
+      "bytes": 18938
+    },
+    {
+      "id": "bg_108",
+      "name": "Background 108",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_108.webp",
+      "bytes": 17400
+    },
+    {
+      "id": "bg_109",
+      "name": "Background 109",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_109.webp",
+      "bytes": 8354
+    },
+    {
+      "id": "bg_110",
+      "name": "Background 110",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_110.webp",
+      "bytes": 34712
+    },
+    {
+      "id": "bg_111",
+      "name": "Background 111",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_111.webp",
+      "bytes": 32960
+    },
+    {
+      "id": "bg_112",
+      "name": "Background 112",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_112.webp",
+      "bytes": 23458
+    },
+    {
+      "id": "bg_113",
+      "name": "Background 113",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_113.webp",
+      "bytes": 11950
+    },
+    {
+      "id": "bg_114",
+      "name": "Background 114",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_114.webp",
+      "bytes": 14248
+    },
+    {
+      "id": "bg_115",
+      "name": "Background 115",
+      "categories": [
+        "scenery"
+      ],
+      "category": "Scenery",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_115.webp",
+      "bytes": 18848
+    },
+    {
+      "id": "bg_116",
+      "name": "Background 116",
+      "categories": [
+        "scenery"
+      ],
+      "category": "Scenery",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_116.webp",
+      "bytes": 31056
+    },
+    {
+      "id": "bg_117",
+      "name": "Background 117",
+      "categories": [
+        "scenery"
+      ],
+      "category": "Scenery",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_117.webp",
+      "bytes": 30612
+    },
+    {
+      "id": "bg_118",
+      "name": "Background 118",
+      "categories": [
+        "scenery"
+      ],
+      "category": "Scenery",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_118.webp",
+      "bytes": 31164
+    },
+    {
+      "id": "bg_119",
+      "name": "Background 119",
+      "categories": [
+        "scenery"
+      ],
+      "category": "Scenery",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_119.webp",
+      "bytes": 37002
+    },
+    {
+      "id": "bg_120",
+      "name": "Background 120",
+      "categories": [
+        "scenery"
+      ],
+      "category": "Scenery",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_120.webp",
+      "bytes": 32126
+    },
+    {
+      "id": "bg_121",
+      "name": "Background 121",
+      "categories": [
+        "scenery"
+      ],
+      "category": "Scenery",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_121.webp",
+      "bytes": 20386
+    },
+    {
+      "id": "bg_122",
+      "name": "Background 122",
+      "categories": [
+        "scenery"
+      ],
+      "category": "Scenery",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_122.webp",
+      "bytes": 31740
+    },
+    {
+      "id": "bg_123",
+      "name": "Background 123",
+      "categories": [
+        "scenery"
+      ],
+      "category": "Scenery",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_123.webp",
+      "bytes": 22680
+    },
+    {
+      "id": "bg_124",
+      "name": "Background 124",
+      "categories": [
+        "scenery"
+      ],
+      "category": "Scenery",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_124.webp",
+      "bytes": 22468
+    },
+    {
+      "id": "bg_125",
+      "name": "Background 125",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_125.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_126",
+      "name": "Background 126",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_126.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_127",
+      "name": "Background 127",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_127.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_128",
+      "name": "Background 128",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_128.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_129",
+      "name": "Background 129",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_129.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_130",
+      "name": "Background 130",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_130.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_131",
+      "name": "Background 131",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_131.webp",
+      "bytes": 1092
+    },
+    {
+      "id": "bg_132",
+      "name": "Background 132",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_132.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_133",
+      "name": "Background 133",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_133.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_134",
+      "name": "Background 134",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_134.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_135",
+      "name": "Background 135",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_135.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_136",
+      "name": "Background 136",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_136.webp",
+      "bytes": 594
+    },
+    {
+      "id": "bg_137",
+      "name": "Background 137",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_137.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_138",
+      "name": "Background 138",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_138.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_139",
+      "name": "Background 139",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_139.webp",
+      "bytes": 520
+    },
+    {
+      "id": "bg_140",
+      "name": "Background 140",
+      "categories": [
+        "solid"
+      ],
+      "category": "Solid",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_140.webp",
+      "bytes": 520
+    }
+  ]
+}
