@@ -27,7 +27,7 @@
       "preview": "assets/themes/daydream_paws/preview.webp",
       "bundle": {
         "asset": "daydream_paws.zip",
-        "bytes": 538035,
+        "bytes": 538907,
         "contains": [
           "background",
           "keycap_normal",
@@ -66,7 +66,7 @@
       "preview": "assets/themes/whisker_dream/preview.webp",
       "bundle": {
         "asset": "whisker_dream.zip",
-        "bytes": 556198,
+        "bytes": 557070,
         "contains": [
           "background",
           "keycap_normal",
@@ -105,7 +105,7 @@
       "preview": "assets/themes/soft_purr/preview.webp",
       "bundle": {
         "asset": "soft_purr.zip",
-        "bytes": 533055,
+        "bytes": 533927,
         "contains": [
           "background",
           "keycap_normal",
@@ -144,7 +144,7 @@
       "preview": "assets/themes/kitty_bliss/preview.webp",
       "bundle": {
         "asset": "kitty_bliss.zip",
-        "bytes": 537696,
+        "bytes": 538568,
         "contains": [
           "background",
           "keycap_normal",
@@ -183,7 +183,7 @@
       "preview": "assets/themes/latte_paws/preview.webp",
       "bundle": {
         "asset": "latte_paws.zip",
-        "bytes": 543021,
+        "bytes": 543893,
         "contains": [
           "background",
           "keycap_normal",
@@ -222,7 +222,7 @@
       "preview": "assets/themes/lazy_whiskers/preview.webp",
       "bundle": {
         "asset": "lazy_whiskers.zip",
-        "bytes": 521846,
+        "bytes": 522718,
         "contains": [
           "background",
           "keycap_normal",
@@ -261,7 +261,7 @@
       "preview": "assets/themes/honey_drip/preview.webp",
       "bundle": {
         "asset": "honey_drip.zip",
-        "bytes": 157074,
+        "bytes": 157822,
         "contains": [
           "background",
           "keycap_normal",
@@ -299,7 +299,7 @@
       "preview": "assets/themes/blue_mayhem/preview.webp",
       "bundle": {
         "asset": "blue_mayhem.zip",
-        "bytes": 176245,
+        "bytes": 176993,
         "contains": [
           "background",
           "keycap_normal",
@@ -337,7 +337,7 @@
       "preview": "assets/themes/strawberry_hug/preview.webp",
       "bundle": {
         "asset": "strawberry_hug.zip",
-        "bytes": 170980,
+        "bytes": 171728,
         "contains": [
           "background",
           "keycap_normal",
@@ -375,7 +375,7 @@
       "preview": "assets/themes/lovely_evil/preview.webp",
       "bundle": {
         "asset": "lovely_evil.zip",
-        "bytes": 148339,
+        "bytes": 149087,
         "contains": [
           "background",
           "keycap_normal",
@@ -413,7 +413,7 @@
       "preview": "assets/themes/oink_oink/preview.webp",
       "bundle": {
         "asset": "oink_oink.zip",
-        "bytes": 176949,
+        "bytes": 177697,
         "contains": [
           "background",
           "keycap_normal",
@@ -451,7 +451,7 @@
       "preview": "assets/themes/velvet_night/preview.webp",
       "bundle": {
         "asset": "velvet_night.zip",
-        "bytes": 181753,
+        "bytes": 182501,
         "contains": [
           "background",
           "keycap_normal",
@@ -489,7 +489,7 @@
       "preview": "assets/themes/bubble_aura/preview.webp",
       "bundle": {
         "asset": "bubble_aura.zip",
-        "bytes": 102412,
+        "bytes": 103160,
         "contains": [
           "background",
           "keycap_normal",
@@ -527,7 +527,7 @@
       "preview": "assets/themes/crystal_drift/preview.webp",
       "bundle": {
         "asset": "crystal_drift.zip",
-        "bytes": 147342,
+        "bytes": 148090,
         "contains": [
           "background",
           "keycap_normal",
@@ -565,7 +565,7 @@
       "preview": "assets/themes/dew_glow/preview.webp",
       "bundle": {
         "asset": "dew_glow.zip",
-        "bytes": 121110,
+        "bytes": 121858,
         "contains": [
           "background",
           "keycap_normal",
@@ -603,7 +603,7 @@
       "preview": "assets/themes/starry_night/preview.webp",
       "bundle": {
         "asset": "starry_night.zip",
-        "bytes": 145772,
+        "bytes": 146520,
         "contains": [
           "background",
           "keycap_normal",
@@ -641,7 +641,7 @@
       "preview": "assets/themes/airy_drift/preview.webp",
       "bundle": {
         "asset": "airy_drift.zip",
-        "bytes": 133281,
+        "bytes": 134029,
         "contains": [
           "background",
           "keycap_normal",
@@ -679,7 +679,7 @@
       "preview": "assets/themes/sunbeam_pop/preview.webp",
       "bundle": {
         "asset": "sunbeam_pop.zip",
-        "bytes": 106243,
+        "bytes": 106991,
         "contains": [
           "background",
           "keycap_normal",
@@ -717,7 +717,7 @@
       "preview": "assets/themes/hello_pink_bow/preview.webp",
       "bundle": {
         "asset": "hello_pink_bow.zip",
-        "bytes": 174859,
+        "bytes": 175731,
         "contains": [
           "background",
           "keycap_normal",
@@ -756,7 +756,7 @@
       "preview": "assets/themes/candy_pop/preview.webp",
       "bundle": {
         "asset": "candy_pop.zip",
-        "bytes": 177413,
+        "bytes": 178285,
         "contains": [
           "background",
           "keycap_normal",
@@ -795,7 +795,7 @@
       "preview": "assets/themes/baby_cloud/preview.webp",
       "bundle": {
         "asset": "baby_cloud.zip",
-        "bytes": 169903,
+        "bytes": 170775,
         "contains": [
           "background",
           "keycap_normal",
@@ -834,7 +834,7 @@
       "preview": "assets/themes/bestie_dream/preview.webp",
       "bundle": {
         "asset": "bestie_dream.zip",
-        "bytes": 172139,
+        "bytes": 173011,
         "contains": [
           "background",
           "keycap_normal",
@@ -874,7 +874,7 @@
       "preview": "assets/themes/fall_cozy_amber/preview.webp",
       "bundle": {
         "asset": "fall_cozy_amber.zip",
-        "bytes": 175335,
+        "bytes": 176207,
         "contains": [
           "background",
           "keycap_normal",
@@ -914,7 +914,7 @@
       "preview": "assets/themes/coral_rhythm/preview.webp",
       "bundle": {
         "asset": "coral_rhythm.zip",
-        "bytes": 181693,
+        "bytes": 182565,
         "contains": [
           "background",
           "keycap_normal",
@@ -953,7 +953,7 @@
       "preview": "assets/themes/sandy_bunny/preview.webp",
       "bundle": {
         "asset": "sandy_bunny.zip",
-        "bytes": 518679,
+        "bytes": 519427,
         "contains": [
           "background",
           "keycap_normal",
@@ -991,7 +991,7 @@
       "preview": "assets/themes/kawaii_inu/preview.webp",
       "bundle": {
         "asset": "kawaii_inu.zip",
-        "bytes": 515931,
+        "bytes": 516679,
         "contains": [
           "background",
           "keycap_normal",
@@ -1029,7 +1029,7 @@
       "preview": "assets/themes/leafy_dream/preview.webp",
       "bundle": {
         "asset": "leafy_dream.zip",
-        "bytes": 562704,
+        "bytes": 563452,
         "contains": [
           "background",
           "keycap_normal",
@@ -1067,7 +1067,7 @@
       "preview": "assets/themes/teddy_snuggle/preview.webp",
       "bundle": {
         "asset": "teddy_snuggle.zip",
-        "bytes": 113191,
+        "bytes": 113939,
         "contains": [
           "background",
           "keycap_normal",
@@ -1105,7 +1105,7 @@
       "preview": "assets/themes/cozy_drizzle/preview.webp",
       "bundle": {
         "asset": "cozy_drizzle.zip",
-        "bytes": 152528,
+        "bytes": 153182,
         "contains": [
           "background",
           "keycap_normal",
@@ -1142,7 +1142,7 @@
       "preview": "assets/themes/floating_cuddle/preview.webp",
       "bundle": {
         "asset": "floating_cuddle.zip",
-        "bytes": 150835,
+        "bytes": 151583,
         "contains": [
           "background",
           "keycap_normal",
@@ -1180,7 +1180,7 @@
       "preview": "assets/themes/coquette_duo/preview.webp",
       "bundle": {
         "asset": "coquette_duo.zip",
-        "bytes": 166526,
+        "bytes": 167494,
         "contains": [
           "background",
           "keycap_normal",
@@ -1220,7 +1220,7 @@
       "preview": "assets/themes/world_cup_glory/preview.webp",
       "bundle": {
         "asset": "world_cup_glory.zip",
-        "bytes": 163590,
+        "bytes": 164558,
         "contains": [
           "background",
           "keycap_normal",
@@ -1260,7 +1260,7 @@
       "preview": "assets/themes/soccer_champion/preview.webp",
       "bundle": {
         "asset": "soccer_champion.zip",
-        "bytes": 208028,
+        "bytes": 208996,
         "contains": [
           "background",
           "keycap_normal",
@@ -1300,7 +1300,7 @@
       "preview": "assets/themes/blossom_sunset/preview.webp",
       "bundle": {
         "asset": "blossom_sunset.zip",
-        "bytes": 223462,
+        "bytes": 224430,
         "contains": [
           "background",
           "keycap_normal",
@@ -1340,7 +1340,7 @@
       "preview": "assets/themes/pink_floral_garden/preview.webp",
       "bundle": {
         "asset": "pink_floral_garden.zip",
-        "bytes": 185166,
+        "bytes": 186134,
         "contains": [
           "background",
           "keycap_normal",
@@ -1380,7 +1380,7 @@
       "preview": "assets/themes/sweet_heart_boy/preview.webp",
       "bundle": {
         "asset": "sweet_heart_boy.zip",
-        "bytes": 134568,
+        "bytes": 135536,
         "contains": [
           "background",
           "keycap_normal",
@@ -1420,7 +1420,7 @@
       "preview": "assets/themes/sweet_heart_girl/preview.webp",
       "bundle": {
         "asset": "sweet_heart_girl.zip",
-        "bytes": 165594,
+        "bytes": 166562,
         "contains": [
           "background",
           "keycap_normal",
@@ -1460,7 +1460,7 @@
       "preview": "assets/themes/chaser_runner/preview.webp",
       "bundle": {
         "asset": "chaser_runner.zip",
-        "bytes": 141954,
+        "bytes": 142922,
         "contains": [
           "background",
           "keycap_normal",
@@ -1500,7 +1500,7 @@
       "preview": "assets/themes/cheesy_escape/preview.webp",
       "bundle": {
         "asset": "cheesy_escape.zip",
-        "bytes": 161596,
+        "bytes": 162564,
         "contains": [
           "background",
           "keycap_normal",
@@ -1540,7 +1540,7 @@
       "preview": "assets/themes/coffee_date/preview.webp",
       "bundle": {
         "asset": "coffee_date.zip",
-        "bytes": 123398,
+        "bytes": 124366,
         "contains": [
           "background",
           "keycap_normal",
@@ -1580,7 +1580,7 @@
       "preview": "assets/themes/retro_chekered/preview.webp",
       "bundle": {
         "asset": "retro_chekered.zip",
-        "bytes": 159487,
+        "bytes": 160455,
         "contains": [
           "background",
           "keycap_normal",
@@ -1621,7 +1621,7 @@
       "preview": "assets/themes/smooth_butter/preview.webp",
       "bundle": {
         "asset": "smooth_butter.zip",
-        "bytes": 147839,
+        "bytes": 148807,
         "contains": [
           "background",
           "keycap_normal",
@@ -1661,7 +1661,7 @@
       "preview": "assets/themes/cinna_berry/preview.webp",
       "bundle": {
         "asset": "cinna_berry.zip",
-        "bytes": 156538,
+        "bytes": 157506,
         "contains": [
           "background",
           "keycap_normal",
@@ -1701,7 +1701,7 @@
       "preview": "assets/themes/frosty_mood/preview.webp",
       "bundle": {
         "asset": "frosty_mood.zip",
-        "bytes": 162272,
+        "bytes": 163240,
         "contains": [
           "background",
           "keycap_normal",
@@ -1741,7 +1741,7 @@
       "preview": "assets/themes/shadow_sprout/preview.webp",
       "bundle": {
         "asset": "shadow_sprout.zip",
-        "bytes": 107990,
+        "bytes": 108958,
         "contains": [
           "background",
           "keycap_normal",
@@ -1781,7 +1781,7 @@
       "preview": "assets/themes/sugar_loop/preview.webp",
       "bundle": {
         "asset": "sugar_loop.zip",
-        "bytes": 106208,
+        "bytes": 107176,
         "contains": [
           "background",
           "keycap_normal",
@@ -1821,7 +1821,7 @@
       "preview": "assets/themes/lazy_marmalade/preview.webp",
       "bundle": {
         "asset": "lazy_marmalade.zip",
-        "bytes": 148846,
+        "bytes": 149814,
         "contains": [
           "background",
           "keycap_normal",
@@ -1861,7 +1861,7 @@
       "preview": "assets/themes/tangorine_calico/preview.webp",
       "bundle": {
         "asset": "tangorine_calico.zip",
-        "bytes": 147778,
+        "bytes": 148746,
         "contains": [
           "background",
           "keycap_normal",
@@ -1901,7 +1901,7 @@
       "preview": "assets/themes/cheshire_giggle/preview.webp",
       "bundle": {
         "asset": "cheshire_giggle.zip",
-        "bytes": 163908,
+        "bytes": 164876,
         "contains": [
           "background",
           "keycap_normal",
@@ -1941,7 +1941,7 @@
       "preview": "assets/themes/paws_hood/preview.webp",
       "bundle": {
         "asset": "paws_hood.zip",
-        "bytes": 169200,
+        "bytes": 170168,
         "contains": [
           "background",
           "keycap_normal",
@@ -1981,7 +1981,7 @@
       "preview": "assets/themes/mario_adventure/preview.webp",
       "bundle": {
         "asset": "mario_adventure.zip",
-        "bytes": 173734,
+        "bytes": 174702,
         "contains": [
           "background",
           "keycap_normal",
@@ -2021,7 +2021,7 @@
       "preview": "assets/themes/cute_party/preview.webp",
       "bundle": {
         "asset": "cute_party.zip",
-        "bytes": 187783,
+        "bytes": 188751,
         "contains": [
           "background",
           "keycap_normal",
@@ -2061,7 +2061,7 @@
       "preview": "assets/themes/sunny_day/preview.webp",
       "bundle": {
         "asset": "sunny_day.zip",
-        "bytes": 175777,
+        "bytes": 176745,
         "contains": [
           "background",
           "keycap_normal",
@@ -2101,7 +2101,7 @@
       "preview": "assets/themes/block_builder/preview.webp",
       "bundle": {
         "asset": "block_builder.zip",
-        "bytes": 73585,
+        "bytes": 74461,
         "contains": [
           "background",
           "keycap_normal",
@@ -2140,7 +2140,7 @@
       "preview": "assets/themes/pixel_quest/preview.webp",
       "bundle": {
         "asset": "pixel_quest.zip",
-        "bytes": 201037,
+        "bytes": 202005,
         "contains": [
           "background",
           "keycap_normal",
@@ -2180,7 +2180,7 @@
       "preview": "assets/themes/survival_game_on/preview.webp",
       "bundle": {
         "asset": "survival_game_on.zip",
-        "bytes": 127017,
+        "bytes": 127893,
         "contains": [
           "background",
           "keycap_normal",
@@ -2219,7 +2219,7 @@
       "preview": "assets/themes/citrus_float/preview.webp",
       "bundle": {
         "asset": "citrus_float.zip",
-        "bytes": 186585,
+        "bytes": 187553,
         "contains": [
           "background",
           "keycap_normal",
@@ -2259,7 +2259,7 @@
       "preview": "assets/themes/starry_treasure/preview.webp",
       "bundle": {
         "asset": "starry_treasure.zip",
-        "bytes": 155538,
+        "bytes": 156506,
         "contains": [
           "background",
           "keycap_normal",
@@ -2299,7 +2299,7 @@
       "preview": "assets/themes/soak_mode/preview.webp",
       "bundle": {
         "asset": "soak_mode.zip",
-        "bytes": 171185,
+        "bytes": 172153,
         "contains": [
           "background",
           "keycap_normal",
@@ -2339,7 +2339,7 @@
       "preview": "assets/themes/tiny_sparkle/preview.webp",
       "bundle": {
         "asset": "tiny_sparkle.zip",
-        "bytes": 152233,
+        "bytes": 153201,
         "contains": [
           "background",
           "keycap_normal",
@@ -2379,7 +2379,7 @@
       "preview": "assets/themes/cyber_girl/preview.webp",
       "bundle": {
         "asset": "cyber_girl.zip",
-        "bytes": 167652,
+        "bytes": 168620,
         "contains": [
           "background",
           "keycap_normal",
@@ -2419,7 +2419,7 @@
       "preview": "assets/themes/dandy_s_world/preview.webp",
       "bundle": {
         "asset": "dandy_s_world.zip",
-        "bytes": 194148,
+        "bytes": 195116,
         "contains": [
           "background",
           "keycap_normal",
@@ -2459,7 +2459,7 @@
       "preview": "assets/themes/rustic_roar/preview.webp",
       "bundle": {
         "asset": "rustic_roar.zip",
-        "bytes": 197672,
+        "bytes": 198640,
         "contains": [
           "background",
           "keycap_normal",
@@ -2499,7 +2499,7 @@
       "preview": "assets/themes/fuzzy_kitty_stripe/preview.webp",
       "bundle": {
         "asset": "fuzzy_kitty_stripe.zip",
-        "bytes": 207226,
+        "bytes": 208194,
         "contains": [
           "background",
           "keycap_normal",
@@ -2539,7 +2539,7 @@
       "preview": "assets/themes/jungle_mirage/preview.webp",
       "bundle": {
         "asset": "jungle_mirage.zip",
-        "bytes": 210790,
+        "bytes": 211758,
         "contains": [
           "background",
           "keycap_normal",
@@ -2579,7 +2579,7 @@
       "preview": "assets/themes/feather_cloud/preview.webp",
       "bundle": {
         "asset": "feather_cloud.zip",
-        "bytes": 217032,
+        "bytes": 218000,
         "contains": [
           "background",
           "keycap_normal",
@@ -2619,7 +2619,7 @@
       "preview": "assets/themes/crystal_glow/preview.webp",
       "bundle": {
         "asset": "crystal_glow.zip",
-        "bytes": 156754,
+        "bytes": 157722,
         "contains": [
           "background",
           "keycap_normal",
@@ -2659,7 +2659,7 @@
       "preview": "assets/themes/cute_leopard/preview.webp",
       "bundle": {
         "asset": "cute_leopard.zip",
-        "bytes": 245398,
+        "bytes": 246366,
         "contains": [
           "background",
           "keycap_normal",
@@ -2699,7 +2699,7 @@
       "preview": "assets/themes/sour_candy/preview.webp",
       "bundle": {
         "asset": "sour_candy.zip",
-        "bytes": 138508,
+        "bytes": 139476,
         "contains": [
           "background",
           "keycap_normal",
@@ -2739,7 +2739,7 @@
       "preview": "assets/themes/cheshire_mirage/preview.webp",
       "bundle": {
         "asset": "cheshire_mirage.zip",
-        "bytes": 234126,
+        "bytes": 235094,
         "contains": [
           "background",
           "keycap_normal",
@@ -2779,7 +2779,7 @@
       "preview": "assets/themes/jelly_cat/preview.webp",
       "bundle": {
         "asset": "jelly_cat.zip",
-        "bytes": 147194,
+        "bytes": 148162,
         "contains": [
           "background",
           "keycap_normal",
@@ -2819,7 +2819,7 @@
       "preview": "assets/themes/lazy_garfield/preview.webp",
       "bundle": {
         "asset": "lazy_garfield.zip",
-        "bytes": 253102,
+        "bytes": 254070,
         "contains": [
           "background",
           "keycap_normal",
@@ -2859,7 +2859,7 @@
       "preview": "assets/themes/kerokerokeroppi/preview.webp",
       "bundle": {
         "asset": "kerokerokeroppi.zip",
-        "bytes": 139580,
+        "bytes": 140548,
         "contains": [
           "background",
           "keycap_normal",
@@ -2899,7 +2899,7 @@
       "preview": "assets/themes/lizard_lizard/preview.webp",
       "bundle": {
         "asset": "lizard_lizard.zip",
-        "bytes": 112698,
+        "bytes": 113666,
         "contains": [
           "background",
           "keycap_normal",
@@ -2939,7 +2939,7 @@
       "preview": "assets/themes/stardust_eve/preview.webp",
       "bundle": {
         "asset": "stardust_eve.zip",
-        "bytes": 463184,
+        "bytes": 464054,
         "contains": [
           "background",
           "keycap_normal",
@@ -2978,7 +2978,7 @@
       "preview": "assets/themes/grapes_soda/preview.webp",
       "bundle": {
         "asset": "grapes_soda.zip",
-        "bytes": 449872,
+        "bytes": 450742,
         "contains": [
           "background",
           "keycap_normal",
@@ -3017,7 +3017,7 @@
       "preview": "assets/themes/psg/preview.webp",
       "bundle": {
         "asset": "psg.zip",
-        "bytes": 229422,
+        "bytes": 230390,
         "contains": [
           "background",
           "keycap_normal",
@@ -3057,7 +3057,7 @@
       "preview": "assets/themes/red_velvet/preview.webp",
       "bundle": {
         "asset": "red_velvet.zip",
-        "bytes": 55304,
+        "bytes": 56174,
         "contains": [
           "background",
           "keycap_normal",
@@ -3096,7 +3096,7 @@
       "preview": "assets/themes/the_gunners/preview.webp",
       "bundle": {
         "asset": "the_gunners.zip",
-        "bytes": 186692,
+        "bytes": 187660,
         "contains": [
           "background",
           "keycap_normal",
@@ -3136,7 +3136,7 @@
       "preview": "assets/themes/eepy_guy/preview.webp",
       "bundle": {
         "asset": "eepy_guy.zip",
-        "bytes": 172554,
+        "bytes": 173522,
         "contains": [
           "background",
           "keycap_normal",
@@ -3176,7 +3176,7 @@
       "preview": "assets/themes/sakura_blossom/preview.webp",
       "bundle": {
         "asset": "sakura_blossom.zip",
-        "bytes": 58244,
+        "bytes": 59114,
         "contains": [
           "background",
           "keycap_normal",
@@ -3215,7 +3215,7 @@
       "preview": "assets/themes/autumn_picnic/preview.webp",
       "bundle": {
         "asset": "autumn_picnic.zip",
-        "bytes": 111884,
+        "bytes": 112754,
         "contains": [
           "background",
           "keycap_normal",
@@ -3254,7 +3254,7 @@
       "preview": "assets/themes/goober/preview.webp",
       "bundle": {
         "asset": "goober.zip",
-        "bytes": 134466,
+        "bytes": 135434,
         "contains": [
           "background",
           "keycap_normal",
@@ -3294,7 +3294,7 @@
       "preview": "assets/themes/minty_lemonade/preview.webp",
       "bundle": {
         "asset": "minty_lemonade.zip",
-        "bytes": 106600,
+        "bytes": 107470,
         "contains": [
           "background",
           "keycap_normal",
@@ -3333,7 +3333,7 @@
       "preview": "assets/themes/silly_fossil_girl/preview.webp",
       "bundle": {
         "asset": "silly_fossil_girl.zip",
-        "bytes": 108574,
+        "bytes": 109542,
         "contains": [
           "background",
           "keycap_normal",
@@ -3373,7 +3373,7 @@
       "preview": "assets/themes/the_goat/preview.webp",
       "bundle": {
         "asset": "the_goat.zip",
-        "bytes": 156582,
+        "bytes": 157456,
         "contains": [
           "background",
           "keycap_normal",
@@ -3412,7 +3412,7 @@
       "preview": "assets/themes/the_magician/preview.webp",
       "bundle": {
         "asset": "the_magician.zip",
-        "bytes": 158842,
+        "bytes": 159810,
         "contains": [
           "background",
           "keycap_normal",
@@ -3453,7 +3453,7 @@
       "preview": "assets/themes/osaru_no_monkichi/preview.webp",
       "bundle": {
         "asset": "osaru_no_monkichi.zip",
-        "bytes": 120664,
+        "bytes": 121632,
         "contains": [
           "background",
           "keycap_normal",
@@ -3494,7 +3494,7 @@
       "preview": "assets/themes/badtz_badtz_maru/preview.webp",
       "bundle": {
         "asset": "badtz_badtz_maru.zip",
-        "bytes": 109092,
+        "bytes": 110060,
         "contains": [
           "background",
           "keycap_normal",
@@ -3535,7 +3535,7 @@
       "preview": "assets/themes/choco_chococat/preview.webp",
       "bundle": {
         "asset": "choco_chococat.zip",
-        "bytes": 103182,
+        "bytes": 104150,
         "contains": [
           "background",
           "keycap_normal",
@@ -3575,7 +3575,7 @@
       "preview": "assets/themes/blackpink/preview.webp",
       "bundle": {
         "asset": "blackpink.zip",
-        "bytes": 172408,
+        "bytes": 173376,
         "contains": [
           "background",
           "keycap_normal",
@@ -3615,7 +3615,7 @@
       "preview": "assets/themes/cortis_core/preview.webp",
       "bundle": {
         "asset": "cortis_core.zip",
-        "bytes": 181616,
+        "bytes": 182584,
         "contains": [
           "background",
           "keycap_normal",
@@ -3655,7 +3655,7 @@
       "preview": "assets/themes/kwangya/preview.webp",
       "bundle": {
         "asset": "kwangya.zip",
-        "bytes": 139596,
+        "bytes": 140564,
         "contains": [
           "background",
           "keycap_normal",
@@ -3695,7 +3695,7 @@
       "preview": "assets/themes/borahae/preview.webp",
       "bundle": {
         "asset": "borahae.zip",
-        "bytes": 154876,
+        "bytes": 155844,
         "contains": [
           "background",
           "keycap_normal",
@@ -3735,7 +3735,7 @@
       "preview": "assets/themes/njz_never_die/preview.webp",
       "bundle": {
         "asset": "njz_never_die.zip",
-        "bytes": 162484,
+        "bytes": 163452,
         "contains": [
           "background",
           "keycap_normal",
@@ -3775,7 +3775,7 @@
       "preview": "assets/themes/magnetic_spark/preview.webp",
       "bundle": {
         "asset": "magnetic_spark.zip",
-        "bytes": 180616,
+        "bytes": 181584,
         "contains": [
           "background",
           "keycap_normal",
@@ -3815,7 +3815,7 @@
       "preview": "assets/themes/donatello/preview.webp",
       "bundle": {
         "asset": "donatello.zip",
-        "bytes": 198476,
+        "bytes": 199444,
         "contains": [
           "background",
           "keycap_normal",
@@ -3855,7 +3855,7 @@
       "preview": "assets/themes/golden_boy/preview.webp",
       "bundle": {
         "asset": "golden_boy.zip",
-        "bytes": 159870,
+        "bytes": 160838,
         "contains": [
           "background",
           "keycap_normal",
@@ -3895,7 +3895,7 @@
       "preview": "assets/themes/penandes/preview.webp",
       "bundle": {
         "asset": "penandes.zip",
-        "bytes": 248404,
+        "bytes": 249372,
         "contains": [
           "background",
           "keycap_normal",
@@ -3935,7 +3935,7 @@
       "preview": "assets/themes/dembouz/preview.webp",
       "bundle": {
         "asset": "dembouz.zip",
-        "bytes": 210964,
+        "bytes": 211932,
         "contains": [
           "background",
           "keycap_normal",
@@ -3975,7 +3975,7 @@
       "preview": "assets/themes/starboy/preview.webp",
       "bundle": {
         "asset": "starboy.zip",
-        "bytes": 179474,
+        "bytes": 180442,
         "contains": [
           "background",
           "keycap_normal",
@@ -4015,7 +4015,7 @@
       "preview": "assets/themes/lewy/preview.webp",
       "bundle": {
         "asset": "lewy.zip",
-        "bytes": 154190,
+        "bytes": 155158,
         "contains": [
           "background",
           "keycap_normal",
@@ -4055,7 +4055,7 @@
       "preview": "assets/themes/sweeper_keeper/preview.webp",
       "bundle": {
         "asset": "sweeper_keeper.zip",
-        "bytes": 176544,
+        "bytes": 177512,
         "contains": [
           "background",
           "keycap_normal",
@@ -4095,7 +4095,7 @@
       "preview": "assets/themes/the_wizard/preview.webp",
       "bundle": {
         "asset": "the_wizard.zip",
-        "bytes": 206300,
+        "bytes": 207268,
         "contains": [
           "background",
           "keycap_normal",
@@ -4135,7 +4135,7 @@
       "preview": "assets/themes/melody_s_8_bit/preview.webp",
       "bundle": {
         "asset": "melody_s_8_bit.zip",
-        "bytes": 182314,
+        "bytes": 183282,
         "contains": [
           "background",
           "keycap_normal",
@@ -4175,7 +4175,7 @@
       "preview": "assets/themes/pixelated_kitty/preview.webp",
       "bundle": {
         "asset": "pixelated_kitty.zip",
-        "bytes": 144378,
+        "bytes": 145346,
         "contains": [
           "background",
           "keycap_normal",
@@ -4215,7 +4215,7 @@
       "preview": "assets/themes/block_jumper/preview.webp",
       "bundle": {
         "asset": "block_jumper.zip",
-        "bytes": 91659,
+        "bytes": 92627,
         "contains": [
           "background",
           "keycap_normal",
@@ -4255,7 +4255,7 @@
       "preview": "assets/themes/suburban_sunshine/preview.webp",
       "bundle": {
         "asset": "suburban_sunshine.zip",
-        "bytes": 154712,
+        "bytes": 155680,
         "contains": [
           "background",
           "keycap_normal",
@@ -4295,7 +4295,7 @@
       "preview": "assets/themes/summer_vibes/preview.webp",
       "bundle": {
         "asset": "summer_vibes.zip",
-        "bytes": 195254,
+        "bytes": 196222,
         "contains": [
           "background",
           "keycap_normal",
@@ -4335,7 +4335,7 @@
       "preview": "assets/themes/gingham_blanket/preview.webp",
       "bundle": {
         "asset": "gingham_blanket.zip",
-        "bytes": 125500,
+        "bytes": 126468,
         "contains": [
           "background",
           "keycap_normal",
@@ -4375,7 +4375,7 @@
       "preview": "assets/themes/harvest_love/preview.webp",
       "bundle": {
         "asset": "harvest_love.zip",
-        "bytes": 132172,
+        "bytes": 133140,
         "contains": [
           "background",
           "keycap_normal",
@@ -4416,7 +4416,7 @@
       "preview": "assets/themes/bunny_the_best/preview.webp",
       "bundle": {
         "asset": "bunny_the_best.zip",
-        "bytes": 150592,
+        "bytes": 151560,
         "contains": [
           "background",
           "keycap_normal",
@@ -4456,7 +4456,7 @@
       "preview": "assets/themes/crayon_shin_chan/preview.webp",
       "bundle": {
         "asset": "crayon_shin_chan.zip",
-        "bytes": 136050,
+        "bytes": 137018,
         "contains": [
           "background",
           "keycap_normal",
@@ -4496,7 +4496,7 @@
       "preview": "assets/themes/jade_moon/preview.webp",
       "bundle": {
         "asset": "jade_moon.zip",
-        "bytes": 204108,
+        "bytes": 205076,
         "contains": [
           "background",
           "keycap_normal",
@@ -4536,7 +4536,7 @@
       "preview": "assets/themes/chuseok_night/preview.webp",
       "bundle": {
         "asset": "chuseok_night.zip",
-        "bytes": 216972,
+        "bytes": 217940,
         "contains": [
           "background",
           "keycap_normal",
@@ -4576,7 +4576,7 @@
       "preview": "assets/themes/chewy_glaze/preview.webp",
       "bundle": {
         "asset": "chewy_glaze.zip",
-        "bytes": 337782,
+        "bytes": 338750,
         "contains": [
           "background",
           "keycap_normal",
@@ -4616,7 +4616,7 @@
       "preview": "assets/themes/pale_moon/preview.webp",
       "bundle": {
         "asset": "pale_moon.zip",
-        "bytes": 287996,
+        "bytes": 288964,
         "contains": [
           "background",
           "keycap_normal",
@@ -4656,7 +4656,7 @@
       "preview": "assets/themes/moon_feast/preview.webp",
       "bundle": {
         "asset": "moon_feast.zip",
-        "bytes": 412716,
+        "bytes": 413684,
         "contains": [
           "background",
           "keycap_normal",
@@ -4696,7 +4696,7 @@
       "preview": "assets/themes/pretty_in_soft/preview.webp",
       "bundle": {
         "asset": "pretty_in_soft.zip",
-        "bytes": 2625667,
+        "bytes": 2626635,
         "contains": [
           "background",
           "keycap_normal",
@@ -4736,7 +4736,7 @@
       "preview": "assets/themes/cat_s_eye/preview.webp",
       "bundle": {
         "asset": "cat_s_eye.zip",
-        "bytes": 2188305,
+        "bytes": 2189273,
         "contains": [
           "background",
           "keycap_normal",
@@ -4776,7 +4776,7 @@
       "preview": "assets/themes/pomni_s_escape/preview.webp",
       "bundle": {
         "asset": "pomni_s_escape.zip",
-        "bytes": 2155641,
+        "bytes": 2156609,
         "contains": [
           "background",
           "keycap_normal",
@@ -4816,7 +4816,7 @@
       "preview": "assets/themes/dear_shelly/preview.webp",
       "bundle": {
         "asset": "dear_shelly.zip",
-        "bytes": 2591589,
+        "bytes": 2592557,
         "contains": [
           "background",
           "keycap_normal",
@@ -4856,7 +4856,7 @@
       "preview": "assets/themes/code_01/preview.webp",
       "bundle": {
         "asset": "code_01.zip",
-        "bytes": 1773600,
+        "bytes": 1774568,
         "contains": [
           "background",
           "keycap_normal",
@@ -4896,7 +4896,7 @@
       "preview": "assets/themes/born_pink/preview.webp",
       "bundle": {
         "asset": "born_pink.zip",
-        "bytes": 199630,
+        "bytes": 200598,
         "contains": [
           "background",
           "keycap_normal",
@@ -4936,7 +4936,7 @@
       "preview": "assets/themes/lucky_girl_synergy/preview.webp",
       "bundle": {
         "asset": "lucky_girl_synergy.zip",
-        "bytes": 182174,
+        "bytes": 183142,
         "contains": [
           "background",
           "keycap_normal",
@@ -4976,7 +4976,7 @@
       "preview": "assets/themes/insect_pillar/preview.webp",
       "bundle": {
         "asset": "insect_pillar.zip",
-        "bytes": 110290,
+        "bytes": 111166,
         "contains": [
           "background",
           "keycap_normal",
@@ -5015,7 +5015,7 @@
       "preview": "assets/themes/oni_maid/preview.webp",
       "bundle": {
         "asset": "oni_maid.zip",
-        "bytes": 180752,
+        "bytes": 181720,
         "contains": [
           "background",
           "keycap_normal",
@@ -5055,7 +5055,7 @@
       "preview": "assets/themes/sun_god/preview.webp",
       "bundle": {
         "asset": "sun_god.zip",
-        "bytes": 179722,
+        "bytes": 180598,
         "contains": [
           "background",
           "keycap_normal",
@@ -5094,7 +5094,7 @@
       "preview": "assets/themes/goldie_s_tank/preview.webp",
       "bundle": {
         "asset": "goldie_s_tank.zip",
-        "bytes": 1210580,
+        "bytes": 1211548,
         "contains": [
           "background",
           "keycap_normal",
@@ -5134,7 +5134,7 @@
       "preview": "assets/themes/chrome_heart/preview.webp",
       "bundle": {
         "asset": "chrome_heart.zip",
-        "bytes": 1266244,
+        "bytes": 1267212,
         "contains": [
           "background",
           "keycap_normal",
@@ -5174,7 +5174,7 @@
       "preview": "assets/themes/maniac_flavor/preview.webp",
       "bundle": {
         "asset": "maniac_flavor.zip",
-        "bytes": 197260,
+        "bytes": 198228,
         "contains": [
           "background",
           "keycap_normal",
@@ -5215,7 +5215,7 @@
       "preview": "assets/themes/purple_dream/preview.webp",
       "bundle": {
         "asset": "purple_dream.zip",
-        "bytes": 830236,
+        "bytes": 831204,
         "contains": [
           "background",
           "keycap_normal",
@@ -5256,7 +5256,7 @@
       "preview": "assets/themes/pumpkin_night/preview.webp",
       "bundle": {
         "asset": "pumpkin_night.zip",
-        "bytes": 662614,
+        "bytes": 663582,
         "contains": [
           "background",
           "keycap_normal",
@@ -5297,7 +5297,7 @@
       "preview": "assets/themes/lavender_skull/preview.webp",
       "bundle": {
         "asset": "lavender_skull.zip",
-        "bytes": 509538,
+        "bytes": 510506,
         "contains": [
           "background",
           "keycap_normal",
@@ -5338,7 +5338,7 @@
       "preview": "assets/themes/pink_romance/preview.webp",
       "bundle": {
         "asset": "pink_romance.zip",
-        "bytes": 646844,
+        "bytes": 647812,
         "contains": [
           "background",
           "keycap_normal",
@@ -5379,7 +5379,7 @@
       "preview": "assets/themes/bloody_love/preview.webp",
       "bundle": {
         "asset": "bloody_love.zip",
-        "bytes": 543804,
+        "bytes": 544772,
         "contains": [
           "background",
           "keycap_normal",
@@ -5420,7 +5420,7 @@
       "preview": "assets/themes/playtime_horror/preview.webp",
       "bundle": {
         "asset": "playtime_horror.zip",
-        "bytes": 660712,
+        "bytes": 661680,
         "contains": [
           "background",
           "keycap_normal",
@@ -5461,7 +5461,7 @@
       "preview": "assets/themes/green_skull/preview.webp",
       "bundle": {
         "asset": "green_skull.zip",
-        "bytes": 679728,
+        "bytes": 680696,
         "contains": [
           "background",
           "keycap_normal",
@@ -5502,7 +5502,7 @@
       "preview": "assets/themes/mystic_witch/preview.webp",
       "bundle": {
         "asset": "mystic_witch.zip",
-        "bytes": 586022,
+        "bytes": 586990,
         "contains": [
           "background",
           "keycap_normal",
@@ -5543,7 +5543,7 @@
       "preview": "assets/themes/moonlit_friends/preview.webp",
       "bundle": {
         "asset": "moonlit_friends.zip",
-        "bytes": 951444,
+        "bytes": 952320,
         "contains": [
           "background",
           "keycap_normal",
@@ -5583,7 +5583,7 @@
       "preview": "assets/themes/creepy_clown/preview.webp",
       "bundle": {
         "asset": "creepy_clown.zip",
-        "bytes": 585104,
+        "bytes": 586072,
         "contains": [
           "background",
           "keycap_normal",
@@ -5624,7 +5624,7 @@
       "preview": "assets/themes/wednesday/preview.webp",
       "bundle": {
         "asset": "wednesday.zip",
-        "bytes": 1000524,
+        "bytes": 1001492,
         "contains": [
           "background",
           "keycap_normal",
@@ -5665,7 +5665,7 @@
       "preview": "assets/themes/silent_stalker/preview.webp",
       "bundle": {
         "asset": "silent_stalker.zip",
-        "bytes": 630922,
+        "bytes": 631890,
         "contains": [
           "background",
           "keycap_normal",
@@ -5706,7 +5706,7 @@
       "preview": "assets/themes/pumpkin_dream/preview.webp",
       "bundle": {
         "asset": "pumpkin_dream.zip",
-        "bytes": 608592,
+        "bytes": 609560,
         "contains": [
           "background",
           "keycap_normal",
@@ -5746,7 +5746,7 @@
       "preview": "assets/themes/seaside_kitty/preview.webp",
       "bundle": {
         "asset": "seaside_kitty.zip",
-        "bytes": 947817,
+        "bytes": 948903,
         "contains": [
           "background",
           "background_night",
@@ -5787,7 +5787,7 @@
       "preview": "assets/themes/sunny_star/preview.webp",
       "bundle": {
         "asset": "sunny_star.zip",
-        "bytes": 1196286,
+        "bytes": 1197372,
         "contains": [
           "background",
           "background_night",
@@ -5829,7 +5829,7 @@
       "preview": "assets/themes/sweet_pinky/preview.webp",
       "bundle": {
         "asset": "sweet_pinky.zip",
-        "bytes": 1853987,
+        "bytes": 1855073,
         "contains": [
           "background",
           "background_night",
@@ -5870,7 +5870,7 @@
       "preview": "assets/themes/sweet_sky_kitty/preview.webp",
       "bundle": {
         "asset": "sweet_sky_kitty.zip",
-        "bytes": 639549,
+        "bytes": 640635,
         "contains": [
           "background",
           "background_night",
@@ -5911,7 +5911,7 @@
       "preview": "assets/themes/pink_gingham_kitty/preview.webp",
       "bundle": {
         "asset": "pink_gingham_kitty.zip",
-        "bytes": 1046789,
+        "bytes": 1047875,
         "contains": [
           "background",
           "background_night",
@@ -5952,7 +5952,7 @@
       "preview": "assets/themes/cartoon_love/preview.webp",
       "bundle": {
         "asset": "cartoon_love.zip",
-        "bytes": 651706,
+        "bytes": 652674,
         "contains": [
           "background",
           "keycap_normal",
@@ -5992,7 +5992,7 @@
       "preview": "assets/themes/amber_heart/preview.webp",
       "bundle": {
         "asset": "amber_heart.zip",
-        "bytes": 3164183,
+        "bytes": 3165151,
         "contains": [
           "background",
           "keycap_normal",
@@ -6032,7 +6032,7 @@
       "preview": "assets/themes/ruby_stage/preview.webp",
       "bundle": {
         "asset": "ruby_stage.zip",
-        "bytes": 2457439,
+        "bytes": 2458407,
         "contains": [
           "background",
           "keycap_normal",
@@ -6072,7 +6072,7 @@
       "preview": "assets/themes/neon_heartbeat/preview.webp",
       "bundle": {
         "asset": "neon_heartbeat.zip",
-        "bytes": 2941449,
+        "bytes": 2942417,
         "contains": [
           "background",
           "keycap_normal",
@@ -6112,7 +6112,7 @@
       "preview": "assets/themes/starlight_love/preview.webp",
       "bundle": {
         "asset": "starlight_love.zip",
-        "bytes": 2473266,
+        "bytes": 2474234,
         "contains": [
           "background",
           "keycap_normal",
@@ -6152,7 +6152,7 @@
       "preview": "assets/themes/lavender_daydream/preview.webp",
       "bundle": {
         "asset": "lavender_daydream.zip",
-        "bytes": 1268226,
+        "bytes": 1269194,
         "contains": [
           "background",
           "keycap_normal",
@@ -6192,7 +6192,7 @@
       "preview": "assets/themes/crystal_crush/preview.webp",
       "bundle": {
         "asset": "crystal_crush.zip",
-        "bytes": 926361,
+        "bytes": 927329,
         "contains": [
           "background",
           "keycap_normal",
@@ -6232,7 +6232,7 @@
       "preview": "assets/themes/rosy_ribbons/preview.webp",
       "bundle": {
         "asset": "rosy_ribbons.zip",
-        "bytes": 1097194,
+        "bytes": 1098070,
         "contains": [
           "background",
           "keycap_normal",
@@ -6271,7 +6271,7 @@
       "preview": "assets/themes/blush_bubbles/preview.webp",
       "bundle": {
         "asset": "blush_bubbles.zip",
-        "bytes": 366572,
+        "bytes": 367540,
         "contains": [
           "background",
           "keycap_normal",
@@ -6311,7 +6311,7 @@
       "preview": "assets/themes/sweetheart_serenade/preview.webp",
       "bundle": {
         "asset": "sweetheart_serenade.zip",
-        "bytes": 645734,
+        "bytes": 646702,
         "contains": [
           "background",
           "keycap_normal",
@@ -6351,7 +6351,7 @@
       "preview": "assets/themes/sugar_sky/preview.webp",
       "bundle": {
         "asset": "sugar_sky.zip",
-        "bytes": 507146,
+        "bytes": 508114,
         "contains": [
           "background",
           "keycap_normal",
@@ -6391,7 +6391,7 @@
       "preview": "assets/themes/bunny_kisses/preview.webp",
       "bundle": {
         "asset": "bunny_kisses.zip",
-        "bytes": 2168025,
+        "bytes": 2168993,
         "contains": [
           "background",
           "keycap_normal",
@@ -6431,7 +6431,7 @@
       "preview": "assets/themes/cozy_catnap/preview.webp",
       "bundle": {
         "asset": "cozy_catnap.zip",
-        "bytes": 130408,
+        "bytes": 131376,
         "contains": [
           "background",
           "keycap_normal",
@@ -6471,7 +6471,7 @@
       "preview": "assets/themes/bunny_bear_picnic/preview.webp",
       "bundle": {
         "asset": "bunny_bear_picnic.zip",
-        "bytes": 660878,
+        "bytes": 661846,
         "contains": [
           "background",
           "keycap_normal",
@@ -6511,7 +6511,7 @@
       "preview": "assets/themes/puppy_pajama_party/preview.webp",
       "bundle": {
         "asset": "puppy_pajama_party.zip",
-        "bytes": 147230,
+        "bytes": 148198,
         "contains": [
           "background",
           "keycap_normal",
@@ -6551,7 +6551,7 @@
       "preview": "assets/themes/midnight_blush/preview.webp",
       "bundle": {
         "asset": "midnight_blush.zip",
-        "bytes": 334634,
+        "bytes": 335602,
         "contains": [
           "background",
           "keycap_normal",
@@ -6591,7 +6591,7 @@
       "preview": "assets/themes/merry_reindeer/preview.webp",
       "bundle": {
         "asset": "merry_reindeer.zip",
-        "bytes": 2724615,
+        "bytes": 2725583,
         "contains": [
           "background",
           "keycap_normal",
@@ -6631,7 +6631,7 @@
       "preview": "assets/themes/cozy_penguin/preview.webp",
       "bundle": {
         "asset": "cozy_penguin.zip",
-        "bytes": 2811105,
+        "bytes": 2812073,
         "contains": [
           "background",
           "keycap_normal",
@@ -6671,7 +6671,7 @@
       "preview": "assets/themes/snowy_bunny/preview.webp",
       "bundle": {
         "asset": "snowy_bunny.zip",
-        "bytes": 2855171,
+        "bytes": 2856139,
         "contains": [
           "background",
           "keycap_normal",
@@ -6711,7 +6711,7 @@
       "preview": "assets/themes/gingerbread_hamster/preview.webp",
       "bundle": {
         "asset": "gingerbread_hamster.zip",
-        "bytes": 3214663,
+        "bytes": 3215631,
         "contains": [
           "background",
           "keycap_normal",
@@ -6751,7 +6751,7 @@
       "preview": "assets/themes/gift_hug_otter/preview.webp",
       "bundle": {
         "asset": "gift_hug_otter.zip",
-        "bytes": 3187435,
+        "bytes": 3188403,
         "contains": [
           "background",
           "keycap_normal",
@@ -6791,7 +6791,7 @@
       "preview": "assets/themes/merry_capybara/preview.webp",
       "bundle": {
         "asset": "merry_capybara.zip",
-        "bytes": 3040531,
+        "bytes": 3041499,
         "contains": [
           "background",
           "keycap_normal",
@@ -6831,7 +6831,7 @@
       "preview": "assets/themes/jolly_tree/preview.webp",
       "bundle": {
         "asset": "jolly_tree.zip",
-        "bytes": 3238271,
+        "bytes": 3239239,
         "contains": [
           "background",
           "keycap_normal",
@@ -6871,7 +6871,7 @@
       "preview": "assets/themes/cozy_santa/preview.webp",
       "bundle": {
         "asset": "cozy_santa.zip",
-        "bytes": 2923473,
+        "bytes": 2924441,
         "contains": [
           "background",
           "keycap_normal",
@@ -6911,7 +6911,7 @@
       "preview": "assets/themes/pastel_hotline/preview.webp",
       "bundle": {
         "asset": "pastel_hotline.zip",
-        "bytes": 2375500,
+        "bytes": 2376468,
         "contains": [
           "background",
           "keycap_normal",
@@ -6951,7 +6951,7 @@
       "preview": "assets/themes/fuzzy_glam/preview.webp",
       "bundle": {
         "asset": "fuzzy_glam.zip",
-        "bytes": 3548574,
+        "bytes": 3549542,
         "contains": [
           "background",
           "keycap_normal",
