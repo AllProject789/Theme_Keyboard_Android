@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "release_tag": "assets-v1",
-  "published_at": "2026-12-16T10:32:26Z",
+  "published_at": "2026-12-16T11:22:25Z",
   "min_app_build": 1,
   "files": {
     "themes": {
@@ -29,6 +29,16 @@
       "path": "catalog/v1/backgrounds.json",
       "count": 107,
       "sha256": "e221b6421af52a8deff4545cab2e1e23e0aaf72e8285fff705d38b8ec2282076"
+    },
+    "effects": {
+      "path": "catalog/v1/effects.json",
+      "count": 189,
+      "sha256": "97f0e201d3b174c1c39187ad7514fdf9cd6829601840988a8f9d93425c0d87a1"
+    },
+    "sounds": {
+      "path": "catalog/v1/sounds.json",
+      "count": 83,
+      "sha256": "6a28bddcca5580c52a997f00fc3b29529075d8d5bf48b6c1a3f5dd91a1a7ca53"
     }
   }
 }
