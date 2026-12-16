@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "published_at": "2026-12-16T06:50:55Z",
+  "min_app_build": 1,
+  "files": {
+    "themes": {
+      "path": "catalog/v1/themes.json",
+      "count": 175,
+      "sha256": "efcf4bf754dbe8db5b994b24c84bb2d53a476ddf10a431ae2d08fb219f045dac"
+    },
+    "wallpapers": {
+      "path": "catalog/v1/wallpapers.json",
+      "count": 0,
+      "sha256": "0955a0c72497b8b796c959df8d06f20a55dd001499f32f3b612fb462d1f61fcb"
+    },
+    "art": {
+      "path": "catalog/v1/art.json",
+      "count": 0,
+      "sha256": "4dc70167ebc411b6473bc25bb65393fa1b067a7f2d0b579e7202c0225f41b7af"
+    },
+    "categories": {
+      "path": "catalog/v1/categories.json",
+      "count": 13,
+      "sha256": "b1eb97a1a321cf65ce4fbfbce78c11434af501b76461183e4ebcb2babd897a51"
+    }
+  }
+}

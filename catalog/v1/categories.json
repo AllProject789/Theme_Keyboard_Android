@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "categories": [
+    {
+      "id": "all",
+      "label": "All",
+      "order": 0,
+      "applies_to": [
+        "themes",
+        "wallpapers"
+      ]
+    },
+    {
+      "id": "aesthetic",
+      "label": "Aesthetic",
+      "order": 1,
+      "applies_to": [
+        "themes"
+      ]
+    },
+    {
+      "id": "cartoon",
+      "label": "Cartoon",
+      "order": 2,
+      "applies_to": [
+        "themes"
+      ]
+    },
+    {
+      "id": "cat",
+      "label": "Cat",
+      "order": 3,
+      "applies_to": [
+        "themes"
+      ]
+    },
+    {
+      "id": "cute",
+      "label": "Cute",
+      "order": 4,
+      "applies_to": [
+        "themes"
+      ]
+    },
+    {
+      "id": "holiday",
+      "label": "Holiday",
+      "order": 5,
+      "applies_to": [
+        "themes"
+      ]
+    },
+    {
+      "id": "kawaii",
+      "label": "Kawaii",
+      "order": 6,
+      "applies_to": [
+        "themes"
+      ]
+    },
+    {
+      "id": "kpop",
+      "label": "K-pop",
+      "order": 7,
+      "applies_to": [
+        "themes"
+      ]
+    },
+    {
+      "id": "minimal",
+      "label": "Minimal",
+      "order": 8,
+      "applies_to": [
+        "themes"
+      ]
+    },
+    {
+      "id": "new",
+      "label": "Newest",
+      "order": 9,
+      "applies_to": [
+        "themes"
+      ]
+    },
+    {
+      "id": "pixel",
+      "label": "Pixel",
+      "order": 10,
+      "applies_to": [
+        "themes"
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "order": 11,
+      "applies_to": [
+        "themes"
+      ]
+    },
+    {
+      "id": "trending",
+      "label": "Trending",
+      "order": 12,
+      "applies_to": [
+        "themes"
+      ]
+    }
+  ]
+}
