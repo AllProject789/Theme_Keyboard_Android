@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 6,
+  "revision": 7,
   "release_tag": "assets-v1",
-  "published_at": "2026-12-17T04:05:32Z",
+  "published_at": "2026-12-17T04:53:24Z",
   "min_app_build": 1,
   "files": {
     "themes": {
@@ -48,7 +48,7 @@
     "discover": {
       "path": "catalog/v1/discover.json",
       "count": 29,
-      "sha256": "487e1effaf3630271212b4aba32a42059c3d7f59891db6cdfcba4f468cd72a0f"
+      "sha256": "930a868aef27fed1109db51e15b10f3e9196c1813f17daa8de06d95868a6811e"
     }
   }
 }
