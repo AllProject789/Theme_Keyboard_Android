@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 5,
+  "revision": 6,
   "release_tag": "assets-v1",
-  "published_at": "2026-12-16T12:19:01Z",
+  "published_at": "2026-12-17T04:05:32Z",
   "min_app_build": 1,
   "files": {
     "themes": {
@@ -44,6 +44,11 @@
       "path": "catalog/v1/fonts.json",
       "count": 114,
       "sha256": "1f88dfab9fea276c806b82ba959b3f8902787a5676cff2b9a20233d9103e6cc8"
+    },
+    "discover": {
+      "path": "catalog/v1/discover.json",
+      "count": 29,
+      "sha256": "487e1effaf3630271212b4aba32a42059c3d7f59891db6cdfcba4f468cd72a0f"
     }
   }
 }
