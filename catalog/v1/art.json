@@ -23,7 +23,7 @@
         "012.webp"
       ],
       "bundle": "sticker_pepe_the_frog.zip",
-      "bundle_sha256": "2d29bf3e60b3b3b7bd11eaf5215cfb4ba96d6f85e21d7d2a6cfff5abdbbae851"
+      "bundle_sha256": "202db71682a626700fcec91d03bb2853c8e27feaedd60fd8d880b8a9491450e8"
     },
     {
       "id": "sticker_football",
@@ -47,7 +47,7 @@
         "012.webp"
       ],
       "bundle": "sticker_football.zip",
-      "bundle_sha256": "49ac3965877223bd614e95d09e6c70e566b54e4ea27828dbfd5f64e5fb70a5ec"
+      "bundle_sha256": "4216edd28a0471af41c837b7cb98650d5b1491f0a071b351b784f90d34eed590"
     },
     {
       "id": "sticker_anya",
@@ -74,7 +74,7 @@
         "015.webp"
       ],
       "bundle": "sticker_anya.zip",
-      "bundle_sha256": "6af1055dfabc2dc741171b088fe70b0065bbf5960d7705a12b05d7e452ab92fe"
+      "bundle_sha256": "b3efb8668958ad5431be25ffe465948c4bb88d32b526ca42a1711a7cfd6e8f76"
     },
     {
       "id": "sticker_flork",
@@ -106,7 +106,7 @@
         "020.webp"
       ],
       "bundle": "sticker_flork.zip",
-      "bundle_sha256": "40d1df7820e2c83667a8a7198bf16ba4b937197200e377c4d463afc1b4e3ffa9"
+      "bundle_sha256": "698828b2f4dc51ed0f6652f71f3af32b1e09915c941620ee345b312073495eba"
     },
     {
       "id": "sticker_kirby_pics",
@@ -126,7 +126,7 @@
         "008.webp"
       ],
       "bundle": "sticker_kirby_pics.zip",
-      "bundle_sha256": "6564c8f3e5a759927e9bbe7b208962927cf2170a3a2542b8469a8f7c97f52537"
+      "bundle_sha256": "06646ef43a3bc56b9628ea8e98086b679ceb9029bae443a0193eb3948f53b5fc"
     },
     {
       "id": "sticker_kpop_demon_hunter",
@@ -150,7 +150,7 @@
         "012.webp"
       ],
       "bundle": "sticker_kpop_demon_hunter.zip",
-      "bundle_sha256": "4d819ae2d25f22cb7236367c547b3a04a0dad28605be17cee16e69b5c6539913"
+      "bundle_sha256": "d6789896e5cb5b35b7181ff7074391881633a23b8fc4a047335dd6625f826a20"
     },
     {
       "id": "sticker_lizard",
@@ -171,7 +171,7 @@
         "009.webp"
       ],
       "bundle": "sticker_lizard.zip",
-      "bundle_sha256": "0d92998a53fa3e4dacc326bc71e1bc19498231f73a0f8a23bff214080a95341f"
+      "bundle_sha256": "1a15a711a01eaf417451f0261d2b7f45f092627a94956a717b25f22429576dd0"
     },
     {
       "id": "sticker_quby",
@@ -203,7 +203,7 @@
         "020.webp"
       ],
       "bundle": "sticker_quby.zip",
-      "bundle_sha256": "ae6f2d2f0a85a5b40be8f1b0050ccc33f1bdcc4beaa97973f30451409cd2e8c8"
+      "bundle_sha256": "fea717d2d763ee952d19f57fce8c93b676825bab77baa153e1e0c8ed263d556b"
     },
     {
       "id": "sticker_snoopy",
@@ -226,7 +226,7 @@
         "011.webp"
       ],
       "bundle": "sticker_snoopy.zip",
-      "bundle_sha256": "78e6de587d5b2192d09d30aaf86446ffb1f506f21cfac524112626568a404f26"
+      "bundle_sha256": "5f1da0bc0c7afc732229528fe4c0553cb61a7a3159a5cbc2c58490c4d43d56a8"
     },
     {
       "id": "sticker_qubylife",
@@ -254,7 +254,7 @@
         "016.gif"
       ],
       "bundle": "sticker_qubylife.zip",
-      "bundle_sha256": "9e3ce5153ce7b58b6929f2124765b40526c0d8747901ef8081dfb8406682fd98"
+      "bundle_sha256": "6750321407c7246467c92a3ba1b4302b08a4cee044f011eeb38fa36db6c6d998"
     },
     {
       "id": "sticker_bear",
@@ -286,7 +286,7 @@
         "020.webp"
       ],
       "bundle": "sticker_bear.zip",
-      "bundle_sha256": "a3169223c39d49c153126016b02c4d0f6025a02c4868071f7456cf79b652d147"
+      "bundle_sha256": "a8b2715fd996be3d0467901aa6a61031261c2a9b97dcf9e867a956c6bb42fbf8"
     },
     {
       "id": "sticker_catcute",
@@ -318,7 +318,7 @@
         "020.webp"
       ],
       "bundle": "sticker_catcute.zip",
-      "bundle_sha256": "7cd5b960aa876f2d624849d1186955473be831abef83f5642e4435b8ac09e75e"
+      "bundle_sha256": "7dd24492b9cfa86b094ef5d75c7362a446bd4b20bc0760e7c3a3c23f5441428d"
     },
     {
       "id": "sticker_chibi",
@@ -350,7 +350,7 @@
         "020.webp"
       ],
       "bundle": "sticker_chibi.zip",
-      "bundle_sha256": "4e06926b043fb2d0bb8446feac48511e15cb1ead95b8290dbcb303c563ec3eb3"
+      "bundle_sha256": "8987cae38f0b39017b4bf6f5b4888f33a8e85a811032790f73b2dc07f9dbd3ad"
     },
     {
       "id": "sticker_cute",
@@ -382,7 +382,7 @@
         "020.webp"
       ],
       "bundle": "sticker_cute.zip",
-      "bundle_sha256": "8da7d0eb4cded93896d220e7e7c92d1e91e637a3fb171962cfc8bb347a1460ea"
+      "bundle_sha256": "45490ef4ed0d9cd813de217990327c4e135631d41ee20507e394168434cb8743"
     },
     {
       "id": "sticker_kawaii",
@@ -414,7 +414,7 @@
         "020.webp"
       ],
       "bundle": "sticker_kawaii.zip",
-      "bundle_sha256": "cb4b486020a2fa6ef8c4eb33fc33ceb5798748e793a6ded58f9054782d4f321b"
+      "bundle_sha256": "570c1b7526ae1604b28ed0bc9fc0ba210438752019dd28e24a789bc2b3071545"
     },
     {
       "id": "sticker_neon_monsters",
@@ -446,7 +446,7 @@
         "020.webp"
       ],
       "bundle": "sticker_neon_monsters.zip",
-      "bundle_sha256": "8c7835414937ffcbc26602dea7c3a6878b21393ec3def6f22e15f89ab2f20cf0"
+      "bundle_sha256": "aa1e3bbcd652ee64da4cdb8fa63ca9a875dac55d5b7efe3743ef6d2aa436da4d"
     },
     {
       "id": "sticker_rabit",
@@ -478,7 +478,7 @@
         "020.webp"
       ],
       "bundle": "sticker_rabit.zip",
-      "bundle_sha256": "8fbb79a7ed56e35643bef8e148afb05a86328a1768e1d740ac38a606a9faf5f9"
+      "bundle_sha256": "d9001d0452258bbb40995b5e68892b1404c09ebe20f47ebac5d33279764b650e"
     },
     {
       "id": "sticker_shin",
@@ -510,7 +510,7 @@
         "020.webp"
       ],
       "bundle": "sticker_shin.zip",
-      "bundle_sha256": "ebf5cc1f9f54dd93c578b0870d1ae801c93ec99f783a08e4a84099781ccbb839"
+      "bundle_sha256": "e6f27965c701dc311d0b8d13776b3272d8d39c4832a81e34c4ad89ca328c9880"
     },
     {
       "id": "sticker_funny_bunny",
@@ -542,7 +542,7 @@
         "020.gif"
       ],
       "bundle": "sticker_funny_bunny.zip",
-      "bundle_sha256": "58bd8423de57fccdee23d30a9ad3701dbb79d3af8e181a144d277fcd37bec597"
+      "bundle_sha256": "234ef4144aaaf0c61bec2fad53af843e2b6410c80bd31365fdeaa1f428bfad32"
     },
     {
       "id": "sticker_alien_vibes",
@@ -574,7 +574,7 @@
         "020.gif"
       ],
       "bundle": "sticker_alien_vibes.zip",
-      "bundle_sha256": "63a07f7de7c01967c03742f8e01ee35e7065c7666fcb77075014d83e668c2daf"
+      "bundle_sha256": "965363261556523645b43e74d1b1186d926f4997ab9a2d3758a248532fdfa51f"
     },
     {
       "id": "sticker_cute_chick",
@@ -606,7 +606,7 @@
         "020.gif"
       ],
       "bundle": "sticker_cute_chick.zip",
-      "bundle_sha256": "cb5758ace1eeb66ed8538e39a97b6b53824004d83b07aaf2f924f18293d188c2"
+      "bundle_sha256": "d0dd9814e9cad4aa04c02dc3b122f1d1ec4ba3c613d05a35f62a101259e67d37"
     },
     {
       "id": "sticker_the_simpsons",
@@ -636,7 +636,7 @@
         "018.gif"
       ],
       "bundle": "sticker_the_simpsons.zip",
-      "bundle_sha256": "319e849e27c45441df45c05271dfedfbc41f61b7b9df0dd53ef9ab51d509e7f9"
+      "bundle_sha256": "f7e22751d86c1547a8b8bcf52040045c55427d864c4392ba2ab5d2de35564620"
     },
     {
       "id": "sticker_cute_buddies",
@@ -668,7 +668,7 @@
         "020.gif"
       ],
       "bundle": "sticker_cute_buddies.zip",
-      "bundle_sha256": "522f32a66da1d49070b3ac0bd2de66992e83441623ee2eb93c7e8a17209a6d2c"
+      "bundle_sha256": "2c9dd597a4d28e0dfb42baa75a145243e5340ef48301831758c5214e306dc667"
     },
     {
       "id": "sticker_bunny_boo",
@@ -700,7 +700,7 @@
         "020.webp"
       ],
       "bundle": "sticker_bunny_boo.zip",
-      "bundle_sha256": "20576cdf84dab723ffd8a62ed62ea98a832a4ab27a0bc002f327e6f38e4cb000"
+      "bundle_sha256": "9a5670b6dcc2d99d82122f3319d7d2c47ff5754ca6d382e356989f07762ac958"
     },
     {
       "id": "sticker_spooky_paws",
@@ -732,7 +732,7 @@
         "020.webp"
       ],
       "bundle": "sticker_spooky_paws.zip",
-      "bundle_sha256": "3582aedb63d880edc10eb64df400e7f352208cf65509adb671b7d3b4f0396a6e"
+      "bundle_sha256": "d39b66664c1560e4a1c86a707fa2a0c42333e624cf6e6679db6c3ce4f36d3333"
     },
     {
       "id": "sticker_spooky_snoopy",
@@ -764,10 +764,10 @@
         "020.webp"
       ],
       "bundle": "sticker_spooky_snoopy.zip",
-      "bundle_sha256": "42dff3f2ed6d78fa3c479580c490af1fc23b0a97b392e1918b8eee48cdbaa451"
+      "bundle_sha256": "054a2dac21f7153a0f404e9347f711d8e130c2a8c1a10b32e053433b998df244"
     },
     {
-      "id": "kaomoji_11",
+      "id": "kaomoji_11_bunny_daily_life",
       "name": "Bunny Daily Life",
       "kind": "kaomoji",
       "free": false,
@@ -826,7 +826,7 @@
       ]
     },
     {
-      "id": "kaomoji_12",
+      "id": "kaomoji_12_hugging",
       "name": "Hugging",
       "kind": "kaomoji",
       "free": true,
@@ -855,7 +855,7 @@
       ]
     },
     {
-      "id": "kaomoji_13",
+      "id": "kaomoji_13_piggy_daily_life",
       "name": "Piggy Daily Life",
       "kind": "kaomoji",
       "free": false,
@@ -887,7 +887,7 @@
       ]
     },
     {
-      "id": "kaomoji_14",
+      "id": "kaomoji_14_kpop_fan",
       "name": "Kpop Fan",
       "kind": "kaomoji",
       "free": false,
@@ -927,7 +927,7 @@
       ]
     },
     {
-      "id": "kaomoji_1",
+      "id": "kaomoji_1_aesthetic",
       "name": "Aesthetic",
       "kind": "kaomoji",
       "free": true,
@@ -959,7 +959,7 @@
       ]
     },
     {
-      "id": "kaomoji_2",
+      "id": "kaomoji_2_uwu",
       "name": "UwU",
       "kind": "kaomoji",
       "free": true,
@@ -988,7 +988,7 @@
       ]
     },
     {
-      "id": "kaomoji_3",
+      "id": "kaomoji_3_cute",
       "name": "Cute",
       "kind": "kaomoji",
       "free": true,
@@ -1017,7 +1017,7 @@
       ]
     },
     {
-      "id": "kaomoji_4",
+      "id": "kaomoji_4_animals",
       "name": "Animals",
       "kind": "kaomoji",
       "free": true,
@@ -1046,7 +1046,7 @@
       ]
     },
     {
-      "id": "kaomoji_5",
+      "id": "kaomoji_5_lenny_face",
       "name": "Lenny Face",
       "kind": "kaomoji",
       "free": false,
@@ -1075,7 +1075,7 @@
       ]
     },
     {
-      "id": "kaomoji_6",
+      "id": "kaomoji_6_kpop",
       "name": "Kpop",
       "kind": "kaomoji",
       "free": true,
@@ -1104,7 +1104,7 @@
       ]
     },
     {
-      "id": "kaomoji_7",
+      "id": "kaomoji_7_greetings",
       "name": "Greetings",
       "kind": "kaomoji",
       "free": true,
@@ -1133,7 +1133,7 @@
       ]
     },
     {
-      "id": "kaomoji_8",
+      "id": "kaomoji_8_stylish_names",
       "name": "Stylish Names",
       "kind": "kaomoji",
       "free": true,
@@ -1162,7 +1162,7 @@
       ]
     },
     {
-      "id": "kaomoji_9",
+      "id": "kaomoji_9_love",
       "name": "Love",
       "kind": "kaomoji",
       "free": true,
@@ -1191,7 +1191,7 @@
       ]
     },
     {
-      "id": "kaomoji_10",
+      "id": "kaomoji_10_hugging",
       "name": "Hugging",
       "kind": "kaomoji",
       "free": true,
@@ -1220,7 +1220,7 @@
       ]
     },
     {
-      "id": "kaomoji_11",
+      "id": "kaomoji_11_angry",
       "name": "Angry",
       "kind": "kaomoji",
       "free": true,
@@ -1259,7 +1259,7 @@
       ]
     },
     {
-      "id": "kaomoji_12",
+      "id": "kaomoji_12_fantasy",
       "name": "Fantasy",
       "kind": "kaomoji",
       "free": false,
@@ -1296,7 +1296,7 @@
       ]
     },
     {
-      "id": "kaomoji_13",
+      "id": "kaomoji_13_nature",
       "name": "Nature",
       "kind": "kaomoji",
       "free": true,
@@ -1335,7 +1335,7 @@
       ]
     },
     {
-      "id": "kaomoji_14",
+      "id": "kaomoji_14_fashion",
       "name": "Fashion",
       "kind": "kaomoji",
       "free": true,
@@ -1372,7 +1372,7 @@
       ]
     },
     {
-      "id": "textart_1",
+      "id": "textart_1_hot",
       "name": "hot",
       "kind": "textArt",
       "free": true,
@@ -1402,7 +1402,7 @@
       ]
     },
     {
-      "id": "textart_2",
+      "id": "textart_2_character",
       "name": "character",
       "kind": "textArt",
       "free": true,
@@ -1436,7 +1436,7 @@
       ]
     },
     {
-      "id": "textart_3",
+      "id": "textart_3_funny",
       "name": "funny",
       "kind": "textArt",
       "free": true,
@@ -1467,7 +1467,7 @@
       ]
     },
     {
-      "id": "textart_4",
+      "id": "textart_4_cute",
       "name": "cute",
       "kind": "textArt",
       "free": true,
@@ -1493,7 +1493,7 @@
       ]
     },
     {
-      "id": "textart_10",
+      "id": "textart_10_friend",
       "name": "friend",
       "kind": "textArt",
       "free": true,
