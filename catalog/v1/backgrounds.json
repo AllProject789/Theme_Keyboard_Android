@@ -1284,6 +1284,246 @@
       "available": true,
       "asset": "assets/backgrounds/bg_140.webp",
       "bytes": 520
+    },
+    {
+      "id": "bg_sakura_picnic",
+      "name": "Sakura Picnic",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_sakura_picnic.webp",
+      "bytes": 60618
+    },
+    {
+      "id": "bg_moonlit_bunny",
+      "name": "Moonlit Bunny",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_moonlit_bunny.webp",
+      "bytes": 19070
+    },
+    {
+      "id": "bg_strawberry_milk",
+      "name": "Strawberry Milk",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_strawberry_milk.webp",
+      "bytes": 20182
+    },
+    {
+      "id": "bg_matcha_kitty",
+      "name": "Matcha Kitty",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_matcha_kitty.webp",
+      "bytes": 185602
+    },
+    {
+      "id": "bg_ocean_pearl",
+      "name": "Ocean Pearl",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_ocean_pearl.webp",
+      "bytes": 31888
+    },
+    {
+      "id": "bg_honey_bear",
+      "name": "Honey Bear",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_honey_bear.webp",
+      "bytes": 28550
+    },
+    {
+      "id": "bg_cotton_candy_sky",
+      "name": "Cotton Candy Sky",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_cotton_candy_sky.webp",
+      "bytes": 28448
+    },
+    {
+      "id": "bg_cherry_bow",
+      "name": "Cherry Bow",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_cherry_bow.webp",
+      "bytes": 35372
+    },
+    {
+      "id": "bg_panda_bamboo",
+      "name": "Panda Bamboo",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_panda_bamboo.webp",
+      "bytes": 44532
+    },
+    {
+      "id": "bg_pixel_arcade",
+      "name": "Pixel Arcade",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_pixel_arcade.webp",
+      "bytes": 28354
+    },
+    {
+      "id": "bg_galaxy_kitten",
+      "name": "Galaxy Kitten",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_galaxy_kitten.webp",
+      "bytes": 33662
+    },
+    {
+      "id": "bg_lemon_fresh",
+      "name": "Lemon Fresh",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_lemon_fresh.webp",
+      "bytes": 19882
+    },
+    {
+      "id": "bg_peach_blossom",
+      "name": "Peach Blossom",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_peach_blossom.webp",
+      "bytes": 65112
+    },
+    {
+      "id": "bg_snow_fox",
+      "name": "Snow Fox",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_snow_fox.webp",
+      "bytes": 31526
+    },
+    {
+      "id": "bg_candy_cane_joy",
+      "name": "Candy Cane Joy",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_candy_cane_joy.webp",
+      "bytes": 117456
+    },
+    {
+      "id": "bg_pink_stage",
+      "name": "Pink Stage",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_pink_stage.webp",
+      "bytes": 40498
+    },
+    {
+      "id": "bg_goal_star",
+      "name": "Goal Star",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_goal_star.webp",
+      "bytes": 157702
+    },
+    {
+      "id": "bg_lilac_butterfly",
+      "name": "Lilac Butterfly",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_lilac_butterfly.webp",
+      "bytes": 37344
+    },
+    {
+      "id": "bg_boba_break",
+      "name": "Boba Break",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_boba_break.webp",
+      "bytes": 19202
+    },
+    {
+      "id": "bg_froggy_pond",
+      "name": "Froggy Pond",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_froggy_pond.webp",
+      "bytes": 24314
     }
   ]
 }

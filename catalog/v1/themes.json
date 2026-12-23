@@ -2,6 +2,786 @@
   "schema": 1,
   "themes": [
     {
+      "id": "sakura_picnic",
+      "source_id": null,
+      "name": "Sakura Picnic",
+      "categories": [
+        "new",
+        "cute"
+      ],
+      "free": true,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#B8336A",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 3,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#B8336A",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/sakura_picnic/preview.webp",
+      "bundle": {
+        "asset": "sakura_picnic.zip",
+        "bytes": 130547,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "moonlit_bunny",
+      "source_id": null,
+      "name": "Moonlit Bunny",
+      "categories": [
+        "new",
+        "aesthetic"
+      ],
+      "free": false,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#4B3A8C",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 1,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#4B3A8C",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/moonlit_bunny/preview.webp",
+      "bundle": {
+        "asset": "moonlit_bunny.zip",
+        "bytes": 108701,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "strawberry_milk",
+      "source_id": null,
+      "name": "Strawberry Milk",
+      "categories": [
+        "new",
+        "kawaii"
+      ],
+      "free": true,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#C22F55",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 2,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#C22F55",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/strawberry_milk/preview.webp",
+      "bundle": {
+        "asset": "strawberry_milk.zip",
+        "bytes": 198509,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "matcha_kitty",
+      "source_id": null,
+      "name": "Matcha Kitty",
+      "categories": [
+        "new",
+        "cat"
+      ],
+      "free": true,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#4F6B2C",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 1,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#4F6B2C",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/matcha_kitty/preview.webp",
+      "bundle": {
+        "asset": "matcha_kitty.zip",
+        "bytes": 267304,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "ocean_pearl",
+      "source_id": null,
+      "name": "Ocean Pearl",
+      "categories": [
+        "new",
+        "aesthetic"
+      ],
+      "free": false,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#1E5F8C",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 1,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#1E5F8C",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/ocean_pearl/preview.webp",
+      "bundle": {
+        "asset": "ocean_pearl.zip",
+        "bytes": 127969,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "honey_bear",
+      "source_id": null,
+      "name": "Honey Bear",
+      "categories": [
+        "new",
+        "cute"
+      ],
+      "free": true,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#8A4B12",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 2,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#8A4B12",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/honey_bear/preview.webp",
+      "bundle": {
+        "asset": "honey_bear.zip",
+        "bytes": 111756,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "cotton_candy_sky",
+      "source_id": null,
+      "name": "Cotton Candy Sky",
+      "categories": [
+        "new",
+        "kawaii"
+      ],
+      "free": false,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#8C3F99",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 1,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#8C3F99",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/cotton_candy_sky/preview.webp",
+      "bundle": {
+        "asset": "cotton_candy_sky.zip",
+        "bytes": 212936,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "cherry_bow",
+      "source_id": null,
+      "name": "Cherry Bow",
+      "categories": [
+        "new",
+        "trending"
+      ],
+      "free": false,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#A3122A",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 3,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#A3122A",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/cherry_bow/preview.webp",
+      "bundle": {
+        "asset": "cherry_bow.zip",
+        "bytes": 111964,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "panda_bamboo",
+      "source_id": null,
+      "name": "Panda Bamboo",
+      "categories": [
+        "new",
+        "cartoon"
+      ],
+      "free": true,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#2F4F2F",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 2,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#2F4F2F",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/panda_bamboo/preview.webp",
+      "bundle": {
+        "asset": "panda_bamboo.zip",
+        "bytes": 293453,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "pixel_arcade",
+      "source_id": null,
+      "name": "Pixel Arcade",
+      "categories": [
+        "new",
+        "pixel"
+      ],
+      "free": false,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#FFFFFF",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 2,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#FFFFFF",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/pixel_arcade/preview.webp",
+      "bundle": {
+        "asset": "pixel_arcade.zip",
+        "bytes": 146193,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "galaxy_kitten",
+      "source_id": null,
+      "name": "Galaxy Kitten",
+      "categories": [
+        "new",
+        "cat"
+      ],
+      "free": false,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#FFFFFF",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 1,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#FFFFFF",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/galaxy_kitten/preview.webp",
+      "bundle": {
+        "asset": "galaxy_kitten.zip",
+        "bytes": 117898,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "lemon_fresh",
+      "source_id": null,
+      "name": "Lemon Fresh",
+      "categories": [
+        "new",
+        "minimal"
+      ],
+      "free": true,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#7A6200",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 2,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#7A6200",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/lemon_fresh/preview.webp",
+      "bundle": {
+        "asset": "lemon_fresh.zip",
+        "bytes": 213264,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "peach_blossom",
+      "source_id": null,
+      "name": "Peach Blossom",
+      "categories": [
+        "new",
+        "cute"
+      ],
+      "free": true,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#B4532A",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 3,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#B4532A",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/peach_blossom/preview.webp",
+      "bundle": {
+        "asset": "peach_blossom.zip",
+        "bytes": 181673,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "snow_fox",
+      "source_id": null,
+      "name": "Snow Fox",
+      "categories": [
+        "new",
+        "holiday"
+      ],
+      "free": false,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#1F4E79",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 3,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#1F4E79",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/snow_fox/preview.webp",
+      "bundle": {
+        "asset": "snow_fox.zip",
+        "bytes": 136975,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "candy_cane_joy",
+      "source_id": null,
+      "name": "Candy Cane Joy",
+      "categories": [
+        "new",
+        "holiday"
+      ],
+      "free": true,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#A5141E",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 3,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#A5141E",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/candy_cane_joy/preview.webp",
+      "bundle": {
+        "asset": "candy_cane_joy.zip",
+        "bytes": 209113,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "pink_stage",
+      "source_id": null,
+      "name": "Pink Stage",
+      "categories": [
+        "new",
+        "kpop"
+      ],
+      "free": false,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#FFFFFF",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 2,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#9C1458",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/pink_stage/preview.webp",
+      "bundle": {
+        "asset": "pink_stage.zip",
+        "bytes": 218804,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "goal_star",
+      "source_id": null,
+      "name": "Goal Star",
+      "categories": [
+        "new",
+        "sport"
+      ],
+      "free": true,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#FFFFFF",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 2,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#FFFFFF",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/goal_star/preview.webp",
+      "bundle": {
+        "asset": "goal_star.zip",
+        "bytes": 253474,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "lilac_butterfly",
+      "source_id": null,
+      "name": "Lilac Butterfly",
+      "categories": [
+        "new",
+        "aesthetic"
+      ],
+      "free": false,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#5B2D82",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 1,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#5B2D82",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/lilac_butterfly/preview.webp",
+      "bundle": {
+        "asset": "lilac_butterfly.zip",
+        "bytes": 133686,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "boba_break",
+      "source_id": null,
+      "name": "Boba Break",
+      "categories": [
+        "new",
+        "trending"
+      ],
+      "free": true,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#6B3F22",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 2,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#6B3F22",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/boba_break/preview.webp",
+      "bundle": {
+        "asset": "boba_break.zip",
+        "bytes": 269391,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "froggy_pond",
+      "source_id": null,
+      "name": "Froggy Pond",
+      "categories": [
+        "new",
+        "cartoon"
+      ],
+      "free": true,
+      "available": true,
+      "sticker_count": 0,
+      "renderer": {
+        "text_color": "#1F5C3A",
+        "text_stroke_color": null,
+        "text_y_offset": null,
+        "effect_type": 1,
+        "toolbar_bg_color": "#00000000",
+        "toolbar_icon_color": "#1F5C3A",
+        "toolbar_border_color": "#00000000",
+        "toolbar_border_width": 1,
+        "toolbar_corner_radius": 6,
+        "day_start_hour": null,
+        "night_start_hour": null
+      },
+      "preview": "assets/themes/froggy_pond/preview.webp",
+      "bundle": {
+        "asset": "froggy_pond.zip",
+        "bytes": 98302,
+        "contains": [
+          "background",
+          "keycap_normal",
+          "keycap_special",
+          "keycap_space",
+          "effect",
+          "font",
+          "sound"
+        ]
+      }
+    },
+    {
       "id": "daydream_paws",
       "source_id": "thm_4d623a69f5145311b7648e7c38f5a6b5",
       "name": "Daydream Paws",
