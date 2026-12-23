@@ -104,6 +104,10 @@
       "order": 12,
       "applies_to": [
         "themes"
+      ],
+      "featured": [
+        "pixel_arcade",
+        "cherry_bow"
       ]
     }
   ]

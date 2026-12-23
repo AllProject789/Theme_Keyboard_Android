@@ -257,7 +257,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.217,
+          0.23
+        ]
       },
       "preview": "assets/themes/cotton_candy_sky/preview.webp",
       "bundle": {
@@ -452,7 +456,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.161,
+          0.145
+        ]
       },
       "preview": "assets/themes/lemon_fresh/preview.webp",
       "bundle": {
@@ -530,7 +538,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.183,
+          0.17
+        ]
       },
       "preview": "assets/themes/snow_fox/preview.webp",
       "bundle": {
@@ -647,7 +659,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.155,
+          0.165
+        ]
       },
       "preview": "assets/themes/goal_star/preview.webp",
       "bundle": {
@@ -686,7 +702,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.163,
+          0.235
+        ]
       },
       "preview": "assets/themes/lilac_butterfly/preview.webp",
       "bundle": {
@@ -725,7 +745,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.155,
+          0.18
+        ]
       },
       "preview": "assets/themes/boba_break/preview.webp",
       "bundle": {
@@ -4390,7 +4414,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.05,
+          0.05
+        ]
       },
       "preview": "assets/themes/cortis_core/preview.webp",
       "bundle": {
@@ -4470,7 +4498,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.05,
+          0.05
+        ]
       },
       "preview": "assets/themes/borahae/preview.webp",
       "bundle": {
@@ -4550,7 +4582,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.05,
+          0.05
+        ]
       },
       "preview": "assets/themes/magnetic_spark/preview.webp",
       "bundle": {
@@ -7086,7 +7122,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.05,
+          0.05
+        ]
       },
       "preview": "assets/themes/sweetheart_serenade/preview.webp",
       "bundle": {
@@ -7366,7 +7406,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.15,
+          0.24
+        ]
       },
       "preview": "assets/themes/merry_reindeer/preview.webp",
       "bundle": {
@@ -7406,7 +7450,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.25,
+          0.23
+        ]
       },
       "preview": "assets/themes/cozy_penguin/preview.webp",
       "bundle": {
@@ -7726,7 +7774,11 @@
         "toolbar_border_width": 1,
         "toolbar_corner_radius": 6,
         "day_start_hour": null,
-        "night_start_hour": null
+        "night_start_hour": null,
+        "toolbar_inset": [
+          0.31,
+          0.285
+        ]
       },
       "preview": "assets/themes/fuzzy_glam/preview.webp",
       "bundle": {
