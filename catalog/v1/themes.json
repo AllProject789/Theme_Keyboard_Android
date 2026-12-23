@@ -661,8 +661,8 @@
         "day_start_hour": null,
         "night_start_hour": null,
         "toolbar_inset": [
-          0.155,
-          0.165
+          0.185,
+          0.195
         ]
       },
       "preview": "assets/themes/goal_star/preview.webp",
