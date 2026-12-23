@@ -1294,8 +1294,8 @@
       "category": "Cute",
       "free": true,
       "available": true,
-      "asset": "assets/backgrounds/bg_sakura_picnic.webp",
-      "bytes": 60618
+      "asset": "assets/backgrounds/bg_sakura_picnic_r11.webp",
+      "bytes": 62482
     },
     {
       "id": "bg_moonlit_bunny",

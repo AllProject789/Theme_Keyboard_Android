@@ -25,10 +25,10 @@
         "day_start_hour": null,
         "night_start_hour": null
       },
-      "preview": "assets/themes/sakura_picnic/preview.webp",
+      "preview": "assets/themes/sakura_picnic/preview_r11.webp",
       "bundle": {
-        "asset": "sakura_picnic.zip",
-        "bytes": 130547,
+        "asset": "sakura_picnic_r11.zip",
+        "bytes": 132411,
         "contains": [
           "background",
           "keycap_normal",
