@@ -2,1144 +2,844 @@
   "schema": 1,
   "fonts": [
     {
-      "id": "fnt_3bde5b7f",
-      "name": ".VnLinus",
+      "id": "fnt_abril_fatface",
+      "name": "Abril Fatface",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_3bde5b7f.ttf",
+      "asset": "assets/fonts/fnt_abril_fatface.ttf",
       "format": "ttf",
-      "bytes": 53532
+      "bytes": 67364
     },
     {
-      "id": "fnt_eecae89d",
-      "name": "1FTV Aptumi",
+      "id": "fnt_architects_daughter",
+      "name": "Architects Daughter",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_architects_daughter.ttf",
+      "format": "ttf",
+      "bytes": 43352
+    },
+    {
+      "id": "fnt_audiowide",
+      "name": "Audiowide",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_eecae89d.ttf",
+      "asset": "assets/fonts/fnt_audiowide.ttf",
       "format": "ttf",
-      "bytes": 68424
+      "bytes": 69916
     },
     {
-      "id": "fnt_a594ed44",
-      "name": "1FTV Tallings Condensed",
+      "id": "fnt_boogaloo",
+      "name": "Boogaloo",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_boogaloo.ttf",
+      "format": "ttf",
+      "bytes": 33960
+    },
+    {
+      "id": "fnt_bubblegum_sans",
+      "name": "Bubblegum Sans",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_a594ed44.ttf",
+      "asset": "assets/fonts/fnt_bubblegum_sans.ttf",
       "format": "ttf",
-      "bytes": 57724
+      "bytes": 38844
     },
     {
-      "id": "fnt_9bc483b5",
-      "name": "a dripping marker",
+      "id": "fnt_bungee",
+      "name": "Bungee",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_bungee.ttf",
+      "format": "ttf",
+      "bytes": 118996
+    },
+    {
+      "id": "fnt_bungee_shade",
+      "name": "Bungee Shade",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_9bc483b5.ttf",
+      "asset": "assets/fonts/fnt_bungee_shade.ttf",
       "format": "ttf",
-      "bytes": 69632
+      "bytes": 304936
     },
     {
-      "id": "fnt_d4279d38",
-      "name": "Abhaya Libre",
-      "free": true,
+      "id": "fnt_caveat_brush",
+      "name": "Caveat Brush",
+      "free": false,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_d4279d38.ttf",
+      "asset": "assets/fonts/fnt_caveat_brush.ttf",
       "format": "ttf",
-      "bytes": 555376
+      "bytes": 295568
     },
     {
-      "id": "fnt_ddae9b78",
-      "name": "AcidpunchW15-Regular",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_ddae9b78.ttf",
-      "format": "ttf",
-      "bytes": 94348
-    },
-    {
-      "id": "fnt_5597e10b",
-      "name": "Akaya Telivigala",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_5597e10b.ttf",
-      "format": "ttf",
-      "bytes": 537588
-    },
-    {
-      "id": "fnt_7a3f571f",
-      "name": "Alley Cat",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_7a3f571f.ttf",
-      "format": "ttf",
-      "bytes": 188480
-    },
-    {
-      "id": "fnt_435adf20",
-      "name": "Averia Gruesa Libre",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_435adf20.ttf",
-      "format": "ttf",
-      "bytes": 110488
-    },
-    {
-      "id": "fnt_e1bc2e47",
-      "name": "Baloo 2 Bold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_e1bc2e47.ttf",
-      "format": "ttf",
-      "bytes": 420092
-    },
-    {
-      "id": "fnt_1dc38047",
-      "name": "Baloo Thambi 2",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_1dc38047.ttf",
-      "format": "ttf",
-      "bytes": 172320
-    },
-    {
-      "id": "fnt_f965835e",
-      "name": "Baloo Thambi 2 SemiBold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_f965835e.ttf",
-      "format": "ttf",
-      "bytes": 172632
-    },
-    {
-      "id": "fnt_1f9bcc5a",
-      "name": "Bangers",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_1f9bcc5a.ttf",
-      "format": "ttf",
-      "bytes": 92468
-    },
-    {
-      "id": "fnt_830ea186",
-      "name": "Bebas Neue",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_830ea186.ttf",
-      "format": "ttf",
-      "bytes": 57676
-    },
-    {
-      "id": "fnt_376dcd0d",
-      "name": "Blender Bold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_376dcd0d.ttf",
-      "format": "ttf",
-      "bytes": 198224
-    },
-    {
-      "id": "fnt_20a3da55",
-      "name": "Boldins",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_20a3da55.ttf",
-      "format": "ttf",
-      "bytes": 163448
-    },
-    {
-      "id": "fnt_2b996f6a",
-      "name": "Burlesk Inline",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_2b996f6a.ttf",
-      "format": "ttf",
-      "bytes": 53704
-    },
-    {
-      "id": "fnt_e4d535e9",
-      "name": "Cabin Sketch",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_e4d535e9.ttf",
-      "format": "ttf",
-      "bytes": 154600
-    },
-    {
-      "id": "fnt_12ad68af",
-      "name": "Carrois Gothic",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_12ad68af.ttf",
-      "format": "ttf",
-      "bytes": 39724
-    },
-    {
-      "id": "fnt_d62b7b9c",
+      "id": "fnt_changa_one",
       "name": "Changa One",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_d62b7b9c.ttf",
+      "asset": "assets/fonts/fnt_changa_one.ttf",
       "format": "ttf",
-      "bytes": 20748
+      "bytes": 22736
     },
     {
-      "id": "fnt_b4166ef4",
+      "id": "fnt_chango",
+      "name": "Chango",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_chango.ttf",
+      "format": "ttf",
+      "bytes": 40732
+    },
+    {
+      "id": "fnt_chelsea_market",
+      "name": "Chelsea Market",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_chelsea_market.ttf",
+      "format": "ttf",
+      "bytes": 172924
+    },
+    {
+      "id": "fnt_cherry_bomb_one",
+      "name": "Cherry Bomb One",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_cherry_bomb_one.ttf",
+      "format": "ttf",
+      "bytes": 214940
+    },
+    {
+      "id": "fnt_chewy",
       "name": "Chewy",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_b4166ef4.ttf",
+      "asset": "assets/fonts/fnt_chewy.ttf",
       "format": "ttf",
-      "bytes": 40212
+      "bytes": 41248
     },
     {
-      "id": "fnt_80c703e7",
-      "name": "ChockABlockNF",
-      "free": true,
+      "id": "fnt_cinzel_decorative",
+      "name": "Cinzel Decorative",
+      "free": false,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_80c703e7.ttf",
+      "asset": "assets/fonts/fnt_cinzel_decorative.ttf",
       "format": "ttf",
-      "bytes": 39460
+      "bytes": 62300
     },
     {
-      "id": "fnt_424cc695",
+      "id": "fnt_coiny",
       "name": "Coiny",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_424cc695.ttf",
-      "format": "ttf",
-      "bytes": 145252
-    },
-    {
-      "id": "fnt_c802d129",
-      "name": "Comic Neue Bold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_c802d129.ttf",
-      "format": "ttf",
-      "bytes": 53376
-    },
-    {
-      "id": "fnt_6815318f",
-      "name": "Concert One",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_6815318f.ttf",
-      "format": "ttf",
-      "bytes": 69996
-    },
-    {
-      "id": "fnt_78bdb305",
-      "name": "Crayon",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_78bdb305.otf",
-      "format": "otf",
-      "bytes": 43224
-    },
-    {
-      "id": "fnt_af46f60f",
-      "name": "Creepster",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_af46f60f.ttf",
-      "format": "ttf",
-      "bytes": 61368
-    },
-    {
-      "id": "fnt_d6af8ec3",
-      "name": "Deadfall",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_d6af8ec3.ttf",
-      "format": "ttf",
-      "bytes": 478976
-    },
-    {
-      "id": "fnt_07452980",
-      "name": "Deicide Remain",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_07452980.otf",
-      "format": "otf",
-      "bytes": 467280
-    },
-    {
-      "id": "fnt_f68d1021",
-      "name": "Delius",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_f68d1021.ttf",
-      "format": "ttf",
-      "bytes": 58848
-    },
-    {
-      "id": "fnt_78d0ab5c",
-      "name": "DK Scurvy Dog",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_78d0ab5c.ttf",
-      "format": "ttf",
-      "bytes": 854140
-    },
-    {
-      "id": "fnt_72283bc4",
-      "name": "Dusk",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_72283bc4.ttf",
-      "format": "ttf",
-      "bytes": 184036
-    },
-    {
-      "id": "fnt_31436e63",
-      "name": "DynaPuff SemiBold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_31436e63.ttf",
-      "format": "ttf",
-      "bytes": 90448
-    },
-    {
-      "id": "fnt_a75d458c",
-      "name": "Eater",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_a75d458c.ttf",
-      "format": "ttf",
-      "bytes": 82476
-    },
-    {
-      "id": "fnt_b2134574",
-      "name": "Facade UA Est",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_b2134574.ttf",
-      "format": "ttf",
-      "bytes": 27824
-    },
-    {
-      "id": "fnt_75956191",
-      "name": "ForcedSquare2",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_75956191.ttf",
-      "format": "ttf",
-      "bytes": 45504
-    },
-    {
-      "id": "fnt_07846895",
-      "name": "Frankfurter Highlight Std",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_07846895.otf",
-      "format": "otf",
-      "bytes": 41556
-    },
-    {
-      "id": "fnt_f384b415",
-      "name": "Frankfurter Inline Std",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_f384b415.otf",
-      "format": "otf",
-      "bytes": 37976
-    },
-    {
-      "id": "fnt_5a98e88e",
-      "name": "Fredericka the Great",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_5a98e88e.ttf",
-      "format": "ttf",
-      "bytes": 484664
-    },
-    {
-      "id": "fnt_8143bd54",
-      "name": "Fredoka",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_8143bd54.ttf",
-      "format": "ttf",
-      "bytes": 49932
-    },
-    {
-      "id": "fnt_57e17aab",
-      "name": "Gochi Hand",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_57e17aab.ttf",
-      "format": "ttf",
-      "bytes": 35948
-    },
-    {
-      "id": "fnt_b761f881",
-      "name": "Greenleaf Banners Regular Ltd",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_b761f881.otf",
-      "format": "otf",
-      "bytes": 101033
-    },
-    {
-      "id": "fnt_27f49de5",
-      "name": "Greenleaf Cameo Pro",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_27f49de5.otf",
-      "format": "otf",
-      "bytes": 99813
-    },
-    {
-      "id": "fnt_6754ff6b",
-      "name": "Greenleaf Engraved Two Ltd",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_6754ff6b.otf",
-      "format": "otf",
-      "bytes": 237701
-    },
-    {
-      "id": "fnt_48d902dc",
-      "name": "Greenleaf Links One Ltd",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_48d902dc.otf",
-      "format": "otf",
-      "bytes": 21733
-    },
-    {
-      "id": "fnt_f21a6181",
-      "name": "Greenleaf Buttons Ltd",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_f21a6181.ttf",
-      "format": "ttf",
-      "bytes": 23428
-    },
-    {
-      "id": "fnt_384144b5",
-      "name": "Greenleaf Diamonds Ltd",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_384144b5.ttf",
-      "format": "ttf",
-      "bytes": 71452
-    },
-    {
-      "id": "fnt_6c684c4e",
-      "name": "Hammersmith One",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_6c684c4e.ttf",
-      "format": "ttf",
-      "bytes": 100352
-    },
-    {
-      "id": "fnt_333718a5",
-      "name": "Hop Serif Hand Lettering",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_333718a5.ttf",
-      "format": "ttf",
-      "bytes": 71856
-    },
-    {
-      "id": "fnt_5bc3464e",
-      "name": "Hop Serif Hand Lettering Lines",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_5bc3464e.ttf",
-      "format": "ttf",
-      "bytes": 127324
-    },
-    {
-      "id": "fnt_004ebd2c",
-      "name": "ITC Isadora",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_004ebd2c.otf",
-      "format": "otf",
-      "bytes": 37776
-    },
-    {
-      "id": "fnt_d661892a",
-      "name": "Jersey 10",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_d661892a.ttf",
-      "format": "ttf",
-      "bytes": 76636
-    },
-    {
-      "id": "fnt_5431134f",
-      "name": "Jersey 20",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_5431134f.ttf",
-      "format": "ttf",
-      "bytes": 127616
-    },
-    {
-      "id": "fnt_95af77ec",
-      "name": "Jersey 25",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_95af77ec.ttf",
-      "format": "ttf",
-      "bytes": 141388
-    },
-    {
-      "id": "fnt_e39fef10",
-      "name": "Kavoon",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_e39fef10.ttf",
-      "format": "ttf",
-      "bytes": 69216
-    },
-    {
-      "id": "fnt_c98cb31a",
-      "name": "Kruger",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_c98cb31a.ttf",
-      "format": "ttf",
-      "bytes": 76268
-    },
-    {
-      "id": "fnt_0789ce9f",
-      "name": "Lack UA Line Italic",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_0789ce9f.ttf",
-      "format": "ttf",
-      "bytes": 213000
-    },
-    {
-      "id": "fnt_3e2f4210",
-      "name": "Mali Bold",
-      "free": true,
-      "available": true,
-      "library": false,
-      "asset": "assets/fonts/fnt_3e2f4210.ttf",
-      "format": "ttf",
-      "bytes": 112176
-    },
-    {
-      "id": "fnt_aa332084",
-      "name": "Mali",
-      "free": true,
-      "available": true,
-      "library": false,
-      "asset": "assets/fonts/fnt_aa332084.ttf",
-      "format": "ttf",
-      "bytes": 112880
-    },
-    {
-      "id": "fnt_e3212f0f",
-      "name": "Mali 2",
-      "free": true,
-      "available": true,
-      "library": false,
-      "asset": "assets/fonts/fnt_e3212f0f.ttf",
-      "format": "ttf",
-      "bytes": 112756
-    },
-    {
-      "id": "fnt_0ba6d92b",
-      "name": "Mali SemiBold",
-      "free": true,
-      "available": true,
-      "library": false,
-      "asset": "assets/fonts/fnt_0ba6d92b.ttf",
-      "format": "ttf",
-      "bytes": 112924
-    },
-    {
-      "id": "fnt_7980c714",
-      "name": "Matemasie",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_7980c714.ttf",
-      "format": "ttf",
-      "bytes": 142688
-    },
-    {
-      "id": "fnt_10ff1ee2",
-      "name": "Metal Mania",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_10ff1ee2.ttf",
-      "format": "ttf",
-      "bytes": 244820
-    },
-    {
-      "id": "fnt_bffc0451",
-      "name": "Morris Roman Bold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_bffc0451.ttf",
-      "format": "ttf",
-      "bytes": 67608
-    },
-    {
-      "id": "fnt_dce203ac",
-      "name": "MTD Summer Show",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_dce203ac.otf",
-      "format": "otf",
-      "bytes": 28052
-    },
-    {
-      "id": "fnt_4ce3a56a",
-      "name": "Oleo Script",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_4ce3a56a.ttf",
-      "format": "ttf",
-      "bytes": 32996
-    },
-    {
-      "id": "fnt_7edc9039",
-      "name": "Optimistic VF App",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_7edc9039.ttf",
-      "format": "ttf",
-      "bytes": 50852
-    },
-    {
-      "id": "fnt_9df7f3a0",
-      "name": "Oswald",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_9df7f3a0.ttf",
-      "format": "ttf",
-      "bytes": 169108
-    },
-    {
-      "id": "fnt_4c366cfc",
-      "name": "Pacifico",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_4c366cfc.ttf",
-      "format": "ttf",
-      "bytes": 43632
-    },
-    {
-      "id": "fnt_a48db64e",
-      "name": "Pangolin",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_a48db64e.ttf",
-      "format": "ttf",
-      "bytes": 589884
-    },
-    {
-      "id": "fnt_496937da",
-      "name": "Patrick Hand",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_496937da.ttf",
-      "format": "ttf",
-      "bytes": 212112
-    },
-    {
-      "id": "fnt_0fd219fa",
-      "name": "Pecita",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_0fd219fa.otf",
-      "format": "otf",
-      "bytes": 863636
-    },
-    {
-      "id": "fnt_c1963fa2",
-      "name": "Pixel Operator Bold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_c1963fa2.ttf",
-      "format": "ttf",
-      "bytes": 16984
-    },
-    {
-      "id": "fnt_3b672324",
-      "name": "Pixelify Sans",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_3b672324.ttf",
-      "format": "ttf",
-      "bytes": 78372
-    },
-    {
-      "id": "fnt_38397504",
-      "name": "Pixelify Sans 2",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_38397504.ttf",
-      "format": "ttf",
-      "bytes": 51072
-    },
-    {
-      "id": "fnt_38c6b95b",
-      "name": "pn?",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_38c6b95b.ttf",
-      "format": "ttf",
-      "bytes": 77648
-    },
-    {
-      "id": "fnt_3225cec6",
-      "name": "Poppins Italic",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_3225cec6.ttf",
-      "format": "ttf",
-      "bytes": 182012
-    },
-    {
-      "id": "fnt_8d909883",
-      "name": "Poppins",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_8d909883.ttf",
+      "asset": "assets/fonts/fnt_coiny.ttf",
       "format": "ttf",
       "bytes": 156520
     },
     {
-      "id": "fnt_707fdc5c",
-      "name": "Poppins 2",
+      "id": "fnt_comic_neue",
+      "name": "Comic Neue",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_comic_neue.ttf",
+      "format": "ttf",
+      "bytes": 55716
+    },
+    {
+      "id": "fnt_courgette",
+      "name": "Courgette",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_707fdc5c.ttf",
+      "asset": "assets/fonts/fnt_courgette.ttf",
       "format": "ttf",
-      "bytes": 158240
+      "bytes": 122072
     },
     {
-      "id": "fnt_379c29c3",
-      "name": "Praise",
+      "id": "fnt_crafty_girls",
+      "name": "Crafty Girls",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_crafty_girls.ttf",
+      "format": "ttf",
+      "bytes": 75336
+    },
+    {
+      "id": "fnt_dancing_script",
+      "name": "Dancing Script",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_379c29c3.ttf",
+      "asset": "assets/fonts/fnt_dancing_script.ttf",
       "format": "ttf",
-      "bytes": 687600
+      "bytes": 133636
     },
     {
-      "id": "fnt_9d0d55a3",
-      "name": "Roboto",
+      "id": "fnt_darumadrop_one",
+      "name": "Darumadrop One",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_darumadrop_one.ttf",
+      "format": "ttf",
+      "bytes": 359120
+    },
+    {
+      "id": "fnt_delius",
+      "name": "Delius",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_9d0d55a3.ttf",
+      "asset": "assets/fonts/fnt_delius.ttf",
       "format": "ttf",
-      "bytes": 168644
+      "bytes": 77488
     },
     {
-      "id": "fnt_dbd285b5",
-      "name": "Roboto 2",
+      "id": "fnt_emilys_candy",
+      "name": "Emilys Candy",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_emilys_candy.ttf",
+      "format": "ttf",
+      "bytes": 237216
+    },
+    {
+      "id": "fnt_fascinate",
+      "name": "Fascinate",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_dbd285b5.ttf",
+      "asset": "assets/fonts/fnt_fascinate.ttf",
       "format": "ttf",
-      "bytes": 146004
+      "bytes": 51900
     },
     {
-      "id": "fnt_acbf6c59",
-      "name": "Roboto Medium",
+      "id": "fnt_fontdiner_swanky",
+      "name": "Fontdiner Swanky",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_fontdiner_swanky.ttf",
+      "format": "ttf",
+      "bytes": 45524
+    },
+    {
+      "id": "fnt_fredoka",
+      "name": "Fredoka",
       "free": true,
       "available": true,
-      "library": false,
-      "asset": "assets/fonts/fnt_acbf6c59.ttf",
+      "library": true,
+      "asset": "assets/fonts/fnt_fredoka.ttf",
       "format": "ttf",
-      "bytes": 3316
+      "bytes": 159184
     },
     {
-      "id": "fnt_a79d2c8a",
+      "id": "fnt_frijole",
+      "name": "Frijole",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_frijole.ttf",
+      "format": "ttf",
+      "bytes": 227836
+    },
+    {
+      "id": "fnt_galindo",
+      "name": "Galindo",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_galindo.ttf",
+      "format": "ttf",
+      "bytes": 58104
+    },
+    {
+      "id": "fnt_gloria_hallelujah",
+      "name": "Gloria Hallelujah",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_gloria_hallelujah.ttf",
+      "format": "ttf",
+      "bytes": 59812
+    },
+    {
+      "id": "fnt_gochi_hand",
+      "name": "Gochi Hand",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_gochi_hand.ttf",
+      "format": "ttf",
+      "bytes": 37352
+    },
+    {
+      "id": "fnt_grand_hotel",
+      "name": "Grand Hotel",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_grand_hotel.ttf",
+      "format": "ttf",
+      "bytes": 65012
+    },
+    {
+      "id": "fnt_griffy",
+      "name": "Griffy",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_griffy.ttf",
+      "format": "ttf",
+      "bytes": 208776
+    },
+    {
+      "id": "fnt_indie_flower",
+      "name": "Indie Flower",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_indie_flower.ttf",
+      "format": "ttf",
+      "bytes": 108196
+    },
+    {
+      "id": "fnt_irish_grover",
+      "name": "Irish Grover",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_irish_grover.ttf",
+      "format": "ttf",
+      "bytes": 52648
+    },
+    {
+      "id": "fnt_jolly_lodger",
+      "name": "Jolly Lodger",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_jolly_lodger.ttf",
+      "format": "ttf",
+      "bytes": 39800
+    },
+    {
+      "id": "fnt_just_another_hand",
+      "name": "Just Another Hand",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_just_another_hand.ttf",
+      "format": "ttf",
+      "bytes": 191076
+    },
+    {
+      "id": "fnt_kaushan_script",
+      "name": "Kaushan Script",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_kaushan_script.ttf",
+      "format": "ttf",
+      "bytes": 210672
+    },
+    {
+      "id": "fnt_kranky",
+      "name": "Kranky",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_kranky.ttf",
+      "format": "ttf",
+      "bytes": 199284
+    },
+    {
+      "id": "fnt_leckerli_one",
+      "name": "Leckerli One",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_leckerli_one.ttf",
+      "format": "ttf",
+      "bytes": 43212
+    },
+    {
+      "id": "fnt_lemon",
+      "name": "Lemon",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_lemon.ttf",
+      "format": "ttf",
+      "bytes": 77180
+    },
+    {
+      "id": "fnt_lilita_one",
+      "name": "Lilita One",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_lilita_one.ttf",
+      "format": "ttf",
+      "bytes": 28092
+    },
+    {
+      "id": "fnt_limelight",
+      "name": "Limelight",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_limelight.ttf",
+      "format": "ttf",
+      "bytes": 132292
+    },
+    {
+      "id": "fnt_lobster_two",
+      "name": "Lobster Two",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_lobster_two.ttf",
+      "format": "ttf",
+      "bytes": 241104
+    },
+    {
+      "id": "fnt_londrina_shadow",
+      "name": "Londrina Shadow",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_londrina_shadow.ttf",
+      "format": "ttf",
+      "bytes": 179844
+    },
+    {
+      "id": "fnt_londrina_solid",
+      "name": "Londrina Solid",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_londrina_solid.ttf",
+      "format": "ttf",
+      "bytes": 92132
+    },
+    {
+      "id": "fnt_luckiest_guy",
+      "name": "Luckiest Guy",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_luckiest_guy.ttf",
+      "format": "ttf",
+      "bytes": 73320
+    },
+    {
+      "id": "fnt_mclaren",
+      "name": "McLaren",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_mclaren.ttf",
+      "format": "ttf",
+      "bytes": 54504
+    },
+    {
+      "id": "fnt_micro_5",
+      "name": "Micro 5",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_micro_5.ttf",
+      "format": "ttf",
+      "bytes": 53936
+    },
+    {
+      "id": "fnt_milonga",
+      "name": "Milonga",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_milonga.ttf",
+      "format": "ttf",
+      "bytes": 209948
+    },
+    {
+      "id": "fnt_molle",
+      "name": "Molle",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_molle.ttf",
+      "format": "ttf",
+      "bytes": 50964
+    },
+    {
+      "id": "fnt_monoton",
+      "name": "Monoton",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_monoton.ttf",
+      "format": "ttf",
+      "bytes": 51604
+    },
+    {
+      "id": "fnt_mountains_of_christmas",
+      "name": "Mountains of Christmas",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_mountains_of_christmas.ttf",
+      "format": "ttf",
+      "bytes": 123172
+    },
+    {
+      "id": "fnt_mystery_quest",
+      "name": "Mystery Quest",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_mystery_quest.ttf",
+      "format": "ttf",
+      "bytes": 42124
+    },
+    {
+      "id": "fnt_neucha",
+      "name": "Neucha",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_neucha.ttf",
+      "format": "ttf",
+      "bytes": 141432
+    },
+    {
+      "id": "fnt_new_rocker",
+      "name": "New Rocker",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_new_rocker.ttf",
+      "format": "ttf",
+      "bytes": 173224
+    },
+    {
+      "id": "fnt_nosifer",
+      "name": "Nosifer",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_nosifer.ttf",
+      "format": "ttf",
+      "bytes": 43272
+    },
+    {
+      "id": "fnt_oleo_script_swash_caps",
+      "name": "Oleo Script Swash Caps",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_oleo_script_swash_caps.ttf",
+      "format": "ttf",
+      "bytes": 40088
+    },
+    {
+      "id": "fnt_orbitron",
+      "name": "Orbitron",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_orbitron.ttf",
+      "format": "ttf",
+      "bytes": 38576
+    },
+    {
+      "id": "fnt_pacifico",
+      "name": "Pacifico",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_pacifico.ttf",
+      "format": "ttf",
+      "bytes": 329380
+    },
+    {
+      "id": "fnt_pangolin",
+      "name": "Pangolin",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_pangolin.ttf",
+      "format": "ttf",
+      "bytes": 593408
+    },
+    {
+      "id": "fnt_parisienne",
+      "name": "Parisienne",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_parisienne.ttf",
+      "format": "ttf",
+      "bytes": 61248
+    },
+    {
+      "id": "fnt_patrick_hand",
+      "name": "Patrick Hand",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_patrick_hand.ttf",
+      "format": "ttf",
+      "bytes": 214772
+    },
+    {
+      "id": "fnt_pixelify_sans",
+      "name": "Pixelify Sans",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_pixelify_sans.ttf",
+      "format": "ttf",
+      "bytes": 79160
+    },
+    {
+      "id": "fnt_playfair_display",
+      "name": "Playfair Display",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_playfair_display.ttf",
+      "format": "ttf",
+      "bytes": 300724
+    },
+    {
+      "id": "fnt_poppins",
+      "name": "Poppins",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_poppins.ttf",
+      "format": "ttf",
+      "bytes": 157312
+    },
+    {
+      "id": "fnt_press_start_2p",
+      "name": "Press Start 2P",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_press_start_2p.ttf",
+      "format": "ttf",
+      "bytes": 118204
+    },
+    {
+      "id": "fnt_quicksand",
+      "name": "Quicksand",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_quicksand.ttf",
+      "format": "ttf",
+      "bytes": 124824
+    },
+    {
+      "id": "fnt_ribeye_marrow",
+      "name": "Ribeye Marrow",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_ribeye_marrow.ttf",
+      "format": "ttf",
+      "bytes": 84896
+    },
+    {
+      "id": "fnt_righteous",
+      "name": "Righteous",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_righteous.ttf",
+      "format": "ttf",
+      "bytes": 43104
+    },
+    {
+      "id": "fnt_rock_salt",
+      "name": "Rock Salt",
+      "free": true,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_rock_salt.ttf",
+      "format": "ttf",
+      "bytes": 124372
+    },
+    {
+      "id": "fnt_rowdies",
       "name": "Rowdies",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_rowdies.ttf",
+      "format": "ttf",
+      "bytes": 76352
+    },
+    {
+      "id": "fnt_sacramento",
+      "name": "Sacramento",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_a79d2c8a.ttf",
+      "asset": "assets/fonts/fnt_sacramento.ttf",
       "format": "ttf",
-      "bytes": 75784
+      "bytes": 79696
     },
     {
-      "id": "fnt_722825f8",
-      "name": "Rye",
+      "id": "fnt_satisfy",
+      "name": "Satisfy",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_satisfy.ttf",
+      "format": "ttf",
+      "bytes": 47928
+    },
+    {
+      "id": "fnt_schoolbell",
+      "name": "Schoolbell",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_722825f8.ttf",
+      "asset": "assets/fonts/fnt_schoolbell.ttf",
       "format": "ttf",
-      "bytes": 179188
+      "bytes": 48904
     },
     {
-      "id": "fnt_29271c25",
-      "name": "Saira Stencil One",
+      "id": "fnt_shadows_into_light",
+      "name": "Shadows Into Light",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_shadows_into_light.ttf",
+      "format": "ttf",
+      "bytes": 54304
+    },
+    {
+      "id": "fnt_short_stack",
+      "name": "Short Stack",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_29271c25.ttf",
+      "asset": "assets/fonts/fnt_short_stack.ttf",
       "format": "ttf",
-      "bytes": 101596
+      "bytes": 68152
     },
     {
-      "id": "fnt_628b91ec",
-      "name": "Sancreek",
+      "id": "fnt_shrikhand",
+      "name": "Shrikhand",
+      "free": false,
+      "available": true,
+      "library": true,
+      "asset": "assets/fonts/fnt_shrikhand.ttf",
+      "format": "ttf",
+      "bytes": 220804
+    },
+    {
+      "id": "fnt_silkscreen",
+      "name": "Silkscreen",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_628b91ec.ttf",
+      "asset": "assets/fonts/fnt_silkscreen.ttf",
       "format": "ttf",
-      "bytes": 47616
+      "bytes": 32220
     },
     {
-      "id": "fnt_0084cf8b",
-      "name": "Sevillana",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_0084cf8b.ttf",
-      "format": "ttf",
-      "bytes": 153540
-    },
-    {
-      "id": "fnt_a8f7a6ac",
-      "name": "Shojumaru",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_a8f7a6ac.ttf",
-      "format": "ttf",
-      "bytes": 69952
-    },
-    {
-      "id": "fnt_4f4bfcc5",
-      "name": "Skranji",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_4f4bfcc5.ttf",
-      "format": "ttf",
-      "bytes": 206660
-    },
-    {
-      "id": "fnt_a20f3a50",
+      "id": "fnt_sniglet",
       "name": "Sniglet",
-      "free": true,
+      "free": false,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_a20f3a50.ttf",
+      "asset": "assets/fonts/fnt_sniglet.ttf",
       "format": "ttf",
-      "bytes": 72828
+      "bytes": 75212
     },
     {
-      "id": "fnt_4891db61",
-      "name": "Special Alphabets 7",
+      "id": "fnt_spicy_rice",
+      "name": "Spicy Rice",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_4891db61.ttf",
+      "asset": "assets/fonts/fnt_spicy_rice.ttf",
       "format": "ttf",
-      "bytes": 14244
+      "bytes": 67244
     },
     {
-      "id": "fnt_5c35ae20",
-      "name": "Special Alphabets 8",
-      "free": true,
+      "id": "fnt_sriracha",
+      "name": "Sriracha",
+      "free": false,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_5c35ae20.ttf",
+      "asset": "assets/fonts/fnt_sriracha.ttf",
       "format": "ttf",
-      "bytes": 25888
+      "bytes": 319896
     },
     {
-      "id": "fnt_91031e30",
-      "name": "Special Alphabets 3",
+      "id": "fnt_sunshiney",
+      "name": "Sunshiney",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_91031e30.ttf",
+      "asset": "assets/fonts/fnt_sunshiney.ttf",
       "format": "ttf",
-      "bytes": 16804
+      "bytes": 160208
     },
     {
-      "id": "fnt_ad5607e4",
-      "name": "Special Alphabets 4",
-      "free": true,
+      "id": "fnt_titan_one",
+      "name": "Titan One",
+      "free": false,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_ad5607e4.ttf",
+      "asset": "assets/fonts/fnt_titan_one.ttf",
       "format": "ttf",
-      "bytes": 10112
+      "bytes": 55712
     },
     {
-      "id": "fnt_14780ea8",
-      "name": "Special Elite",
+      "id": "fnt_varela_round",
+      "name": "Varela Round",
       "free": true,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_14780ea8.ttf",
+      "asset": "assets/fonts/fnt_varela_round.ttf",
       "format": "ttf",
-      "bytes": 151068
+      "bytes": 132748
     },
     {
-      "id": "fnt_6e9eef4f",
-      "name": "Super Mario 256",
-      "free": true,
+      "id": "fnt_yellowtail",
+      "name": "Yellowtail",
+      "free": false,
       "available": true,
       "library": true,
-      "asset": "assets/fonts/fnt_6e9eef4f.ttf",
+      "asset": "assets/fonts/fnt_yellowtail.ttf",
       "format": "ttf",
-      "bytes": 16312
-    },
-    {
-      "id": "fnt_11495f4d",
-      "name": "SVN-Cupcake",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_11495f4d.ttf",
-      "format": "ttf",
-      "bytes": 281136
-    },
-    {
-      "id": "fnt_c5ca82b8",
-      "name": "SVN-Poppins Bold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_c5ca82b8.ttf",
-      "format": "ttf",
-      "bytes": 400924
-    },
-    {
-      "id": "fnt_a5562e71",
-      "name": "Tac One",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_a5562e71.ttf",
-      "format": "ttf",
-      "bytes": 144256
-    },
-    {
-      "id": "fnt_ded182d4",
-      "name": "Tagesschrift",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_ded182d4.ttf",
-      "format": "ttf",
-      "bytes": 145432
-    },
-    {
-      "id": "fnt_404e5117",
-      "name": "Urbanist Bold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_404e5117.ttf",
-      "format": "ttf",
-      "bytes": 42636
-    },
-    {
-      "id": "fnt_453743b8",
-      "name": "Urbanist ExtraBold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_453743b8.ttf",
-      "format": "ttf",
-      "bytes": 42908
-    },
-    {
-      "id": "fnt_7f4d3cc6",
-      "name": "Urbanist Light",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_7f4d3cc6.ttf",
-      "format": "ttf",
-      "bytes": 42764
-    },
-    {
-      "id": "fnt_6aefc059",
-      "name": "Urbanist",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_6aefc059.ttf",
-      "format": "ttf",
-      "bytes": 42752
-    },
-    {
-      "id": "fnt_e5085e0a",
-      "name": "Urbanist 2",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_e5085e0a.ttf",
-      "format": "ttf",
-      "bytes": 42704
-    },
-    {
-      "id": "fnt_e36b4e1e",
-      "name": "Urbanist SemiBold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_e36b4e1e.ttf",
-      "format": "ttf",
-      "bytes": 42740
-    },
-    {
-      "id": "fnt_c06728d5",
-      "name": "Urbanist Bold 2",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_c06728d5.ttf",
-      "format": "ttf",
-      "bytes": 42632
-    },
-    {
-      "id": "fnt_1d041125",
-      "name": "Urbanist 3",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_1d041125.ttf",
-      "format": "ttf",
-      "bytes": 42700
-    },
-    {
-      "id": "fnt_5057980c",
-      "name": "VNI-Bandit Bold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_5057980c.ttf",
-      "format": "ttf",
-      "bytes": 43566
-    },
-    {
-      "id": "fnt_7d7735e4",
-      "name": "VNI-Fato Bold",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_7d7735e4.ttf",
-      "format": "ttf",
-      "bytes": 72586
-    },
-    {
-      "id": "fnt_cee34b1d",
-      "name": "VT323",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_cee34b1d.ttf",
-      "format": "ttf",
-      "bytes": 149688
-    },
-    {
-      "id": "fnt_a49f430e",
-      "name": "Wendy One",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_a49f430e.ttf",
-      "format": "ttf",
-      "bytes": 21536
-    },
-    {
-      "id": "fnt_3454b655",
-      "name": "Yuyu",
-      "free": true,
-      "available": true,
-      "library": true,
-      "asset": "assets/fonts/fnt_3454b655.ttf",
-      "format": "ttf",
-      "bytes": 55412
+      "bytes": 62216
     }
   ]
 }

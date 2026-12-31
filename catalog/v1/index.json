@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "revision": 18,
+  "revision": 19,
   "release_tag": "assets-v1",
-  "published_at": "2026-12-31T11:35:30Z",
+  "published_at": "2026-12-31T12:11:18Z",
   "min_app_build": 1,
   "files": {
     "themes": {
       "path": "catalog/v1/themes.json",
-      "count": 235,
-      "sha256": "51167bc146e040827126baafd6f11edd23528911b1aa637d12b358722d0f67fd"
+      "count": 102,
+      "sha256": "e3c1bc34119f77a383c41549cbbe88044c498cc3c1b67aec6143c0acec06565e"
     },
     "wallpapers": {
       "path": "catalog/v1/wallpapers.json",
@@ -17,38 +17,38 @@
     },
     "art": {
       "path": "catalog/v1/art.json",
-      "count": 66,
-      "sha256": "d1fb38fc460f867c4fa768b997ae62eba639f85fb9ab7a068ee309af1a4a412a"
+      "count": 43,
+      "sha256": "32d723a89134a76675c41502a7e6f2d92719f0dbb966f09e45ccc466c2e16000"
     },
     "categories": {
       "path": "catalog/v1/categories.json",
       "count": 13,
-      "sha256": "d0085963628d78ccb4b348fe08a7502e271274a364b11f568d3b0770f4753f88"
+      "sha256": "bc6d61f121c23567adacb373bef35542a366ed347c49029d97b49a833211195a"
     },
     "backgrounds": {
       "path": "catalog/v1/backgrounds.json",
-      "count": 167,
-      "sha256": "9f2466c1bc09b7365eb45ff7684cd7ec13b876986b658073bec785c0b0bb109d"
+      "count": 69,
+      "sha256": "6a0ca903d4879ba36f6a1faa96cfcb87c5d43982e3f4476ed209e5e907eb6253"
     },
     "effects": {
       "path": "catalog/v1/effects.json",
-      "count": 189,
-      "sha256": "97f0e201d3b174c1c39187ad7514fdf9cd6829601840988a8f9d93425c0d87a1"
+      "count": 60,
+      "sha256": "bc823be69490fbe82214e39dda19c25f847385d4e55e9d8ed4089d7b3713a622"
     },
     "sounds": {
       "path": "catalog/v1/sounds.json",
-      "count": 83,
-      "sha256": "6a28bddcca5580c52a997f00fc3b29529075d8d5bf48b6c1a3f5dd91a1a7ca53"
+      "count": 40,
+      "sha256": "730fb6e79ee02a7cdebd3b83a8024009bb7b2ee76958befbe6c372409a89813a"
     },
     "fonts": {
       "path": "catalog/v1/fonts.json",
-      "count": 114,
-      "sha256": "1f88dfab9fea276c806b82ba959b3f8902787a5676cff2b9a20233d9103e6cc8"
+      "count": 84,
+      "sha256": "42d1148e6ee9b1dc5789f2780e2cbae415f8a0f5ff7815332349d83fdf95f57c"
     },
     "discover": {
       "path": "catalog/v1/discover.json",
-      "count": 29,
-      "sha256": "930a868aef27fed1109db51e15b10f3e9196c1813f17daa8de06d95868a6811e"
+      "count": 0,
+      "sha256": "91b8db8bdc8351d9fe1d17c81d5c20f0b4ad2c6e449cb5b0f040152d45039e97"
     }
   }
 }
