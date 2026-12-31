@@ -1524,6 +1524,486 @@
       "available": true,
       "asset": "assets/backgrounds/bg_froggy_pond.webp",
       "bytes": 24314
+    },
+    {
+      "id": "bg_sleepy_calico",
+      "name": "Sleepy Calico",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_sleepy_calico.webp",
+      "bytes": 95042
+    },
+    {
+      "id": "bg_midnight_meow",
+      "name": "Midnight Meow",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_midnight_meow.webp",
+      "bytes": 16220
+    },
+    {
+      "id": "bg_sushi_neko",
+      "name": "Sushi Neko",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_sushi_neko.webp",
+      "bytes": 58214
+    },
+    {
+      "id": "bg_violet_whiskers",
+      "name": "Violet Whiskers",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_violet_whiskers.webp",
+      "bytes": 19602
+    },
+    {
+      "id": "bg_dino_buddies",
+      "name": "Dino Buddies",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_dino_buddies.webp",
+      "bytes": 18988
+    },
+    {
+      "id": "bg_duck_parade",
+      "name": "Duck Parade",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_duck_parade.webp",
+      "bytes": 19046
+    },
+    {
+      "id": "bg_space_robot",
+      "name": "Space Robot",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_space_robot.webp",
+      "bytes": 18676
+    },
+    {
+      "id": "bg_dragon_nap",
+      "name": "Dragon Nap",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_dragon_nap.webp",
+      "bytes": 23698
+    },
+    {
+      "id": "bg_satin_blush",
+      "name": "Satin Blush",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_satin_blush.webp",
+      "bytes": 29358
+    },
+    {
+      "id": "bg_golden_hour",
+      "name": "Golden Hour",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_golden_hour.webp",
+      "bytes": 19300
+    },
+    {
+      "id": "bg_misty_forest",
+      "name": "Misty Forest",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_misty_forest.webp",
+      "bytes": 19094
+    },
+    {
+      "id": "bg_vanilla_patisserie",
+      "name": "Vanilla Patisserie",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_vanilla_patisserie.webp",
+      "bytes": 28702
+    },
+    {
+      "id": "bg_penguin_float",
+      "name": "Penguin Float",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_penguin_float.webp",
+      "bytes": 27866
+    },
+    {
+      "id": "bg_daisy_lamb",
+      "name": "Daisy Lamb",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_daisy_lamb.webp",
+      "bytes": 27718
+    },
+    {
+      "id": "bg_jelly_crush",
+      "name": "Jelly Crush",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_jelly_crush.webp",
+      "bytes": 14960
+    },
+    {
+      "id": "bg_pudding_pal",
+      "name": "Pudding Pal",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_pudding_pal.webp",
+      "bytes": 14472
+    },
+    {
+      "id": "bg_unicorn_dream",
+      "name": "Unicorn Dream",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_unicorn_dream.webp",
+      "bytes": 36792
+    },
+    {
+      "id": "bg_neon_night_city",
+      "name": "Neon Night City",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_neon_night_city.webp",
+      "bytes": 29800
+    },
+    {
+      "id": "bg_liquid_silver",
+      "name": "Liquid Silver",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_liquid_silver.webp",
+      "bytes": 30942
+    },
+    {
+      "id": "bg_leopard_kiss",
+      "name": "Leopard Kiss",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_leopard_kiss.webp",
+      "bytes": 39482
+    },
+    {
+      "id": "bg_lucky_clover",
+      "name": "Lucky Clover",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_lucky_clover.webp",
+      "bytes": 21326
+    },
+    {
+      "id": "bg_retro_meadow",
+      "name": "Retro Meadow",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_retro_meadow.webp",
+      "bytes": 22176
+    },
+    {
+      "id": "bg_octo_voyage",
+      "name": "Octo Voyage",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_octo_voyage.webp",
+      "bytes": 27006
+    },
+    {
+      "id": "bg_donut_byte",
+      "name": "Donut Byte",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_donut_byte.webp",
+      "bytes": 27586
+    },
+    {
+      "id": "bg_knight_quest",
+      "name": "Knight Quest",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_knight_quest.webp",
+      "bytes": 27588
+    },
+    {
+      "id": "bg_cloud_white",
+      "name": "Cloud White",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_cloud_white.webp",
+      "bytes": 10046
+    },
+    {
+      "id": "bg_latte_line",
+      "name": "Latte Line",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_latte_line.webp",
+      "bytes": 14202
+    },
+    {
+      "id": "bg_noir_love",
+      "name": "Noir Love",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_noir_love.webp",
+      "bytes": 8754
+    },
+    {
+      "id": "bg_sage_leaf",
+      "name": "Sage Leaf",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_sage_leaf.webp",
+      "bytes": 28294
+    },
+    {
+      "id": "bg_lightstick_glow",
+      "name": "Lightstick Glow",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_lightstick_glow.webp",
+      "bytes": 21570
+    },
+    {
+      "id": "bg_idol_debut",
+      "name": "Idol Debut",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_idol_debut.webp",
+      "bytes": 44744
+    },
+    {
+      "id": "bg_photocard_holo",
+      "name": "Photocard Holo",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_photocard_holo.webp",
+      "bytes": 26866
+    },
+    {
+      "id": "bg_encore_blue",
+      "name": "Encore Blue",
+      "categories": [
+        "aesthetic"
+      ],
+      "category": "Aesthetic",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_encore_blue.webp",
+      "bytes": 28422
+    },
+    {
+      "id": "bg_buzzer_beater",
+      "name": "Buzzer Beater",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_buzzer_beater.webp",
+      "bytes": 56996
+    },
+    {
+      "id": "bg_tennis_club",
+      "name": "Tennis Club",
+      "categories": [
+        "minimal"
+      ],
+      "category": "Minimal",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_tennis_club.webp",
+      "bytes": 37772
+    },
+    {
+      "id": "bg_skate_vibes",
+      "name": "Skate Vibes",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_skate_vibes.webp",
+      "bytes": 28826
+    },
+    {
+      "id": "bg_cricket_champ",
+      "name": "Cricket Champ",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_cricket_champ.webp",
+      "bytes": 30368
+    },
+    {
+      "id": "bg_santa_paws",
+      "name": "Santa Paws",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_santa_paws.webp",
+      "bytes": 93582
+    },
+    {
+      "id": "bg_pumpkin_boo",
+      "name": "Pumpkin Boo",
+      "categories": [
+        "cartoon"
+      ],
+      "category": "Cartoon",
+      "free": false,
+      "available": true,
+      "asset": "assets/backgrounds/bg_pumpkin_boo.webp",
+      "bytes": 18072
+    },
+    {
+      "id": "bg_spring_eggs",
+      "name": "Spring Eggs",
+      "categories": [
+        "cute"
+      ],
+      "category": "Cute",
+      "free": true,
+      "available": true,
+      "asset": "assets/backgrounds/bg_spring_eggs.webp",
+      "bytes": 24692
     }
   ]
 }
